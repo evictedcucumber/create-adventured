@@ -47,6 +47,7 @@
 
 		[types.wood_type.minecraft]
 			pale_oak = true
+			poplar = true
 
 		[types.wood_type.quark]
 			azalea = true
@@ -123,6 +124,9 @@
 
 		[types.leaves_type.minecraft]
 			pale_oak = true
+			red_poplar = true
+			orange_poplar = true
+			yellow_poplar = true
 
 		[types.leaves_type.quark]
 			ancient = true
@@ -220,6 +224,18 @@
 			small_brick_stairs = true
 			cut_bricks = true
 			polished_cut_stairs = true
+			belt_funnel = true
+			encased_cogwheel = true
+			funnel = true
+			casing = true
+			table_cloth = true
+			scaffolding = true
+			alloy = true
+			encased_large_cogwheel = true
+			ladder = true
+			encased_shaft = true
+			door = true
+			bars = true
 
 		[entries.stone_type.handcrafted]
 			corner_trim = true
@@ -415,6 +431,9 @@
 			half_drawers_4 = true
 			half_drawers_2 = true
 			trim = true
+
+		[entries.wood_type.vanillabackport]
+			shelf = true
 
 		[entries.leaves_type.chipped]
 			magenta_flower_leaves = true
