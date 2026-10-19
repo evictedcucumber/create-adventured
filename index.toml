@@ -1898,7 +1898,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks-create-integration.pw.toml"
-hash = "1c1f877bcec8e25a1330360db8867153a1e63c951e24a5c24223acdbc25590f3"
+hash = "ad3db3d5ed1c4d54f3c00cf257ce8ebdb1a71f3d2d6dd324bd82d115105ef8ad"
 metafile = true
 
 [[files]]
