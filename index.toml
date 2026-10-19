@@ -1513,7 +1513,7 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "acb8232174f868f0e74f950aafb7c77204d8c7cf3918e6978a18ec397c87a46b"
+hash = "9cc51d97bccc884cc2f776a26d1e22d5caec7709155ac0bbb69ee6fbd0421303"
 metafile = true
 
 [[files]]
