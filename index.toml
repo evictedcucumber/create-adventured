@@ -1193,7 +1193,7 @@ metafile = true
 
 [[files]]
 file = "mods/ambientsounds.pw.toml"
-hash = "b15369e1e757ae649ddcabee12f452306a0c477510aba821971b295f774c3fba"
+hash = "cffa579e53f23f66315bc06a18486ff67acc89eb4b65aadc973bbdc0758e3663"
 metafile = true
 
 [[files]]
