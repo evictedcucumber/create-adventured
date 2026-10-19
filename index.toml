@@ -1940,6 +1940,11 @@ hash = "18a6653fa069a437b32cbf1d1e8df298e00ebe1aee7eceb4da5d97750c639dc7"
 metafile = true
 
 [[files]]
+file = "mods/shuffle.pw.toml"
+hash = "ca40e097d8cbbac40db358bbfa5d9f48abae3ccf4f29edc28d450dfff80a24a8"
+metafile = true
+
+[[files]]
 file = "mods/sodium-extra.pw.toml"
 hash = "fbcfcb40dbab40b371e7dc090d6459225f6ddf7b5696d8c0c7b4e7e05cc6d645"
 metafile = true
