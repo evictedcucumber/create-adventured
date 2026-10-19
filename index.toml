@@ -1903,7 +1903,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
-hash = "4be9ee979559a9b70ae056f868bba1e6335f4ff4e5f9d27e5a573eb4d9fe4248"
+hash = "ebca34ef9be99cac97b1414a35bce5955e7ff592aa11c21ab26f50d1c809bb04"
 metafile = true
 
 [[files]]
