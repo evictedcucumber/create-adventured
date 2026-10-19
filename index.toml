@@ -1783,7 +1783,7 @@ metafile = true
 
 [[files]]
 file = "mods/platform.pw.toml"
-hash = "ab01c858d0946c5acddc2d3d8c9638a6cf45319ad4e9e62537340c51b1390945"
+hash = "491b704db2e92faf157c34fdd47fe864e7f047461ffe526efb116b3de284641e"
 metafile = true
 
 [[files]]
