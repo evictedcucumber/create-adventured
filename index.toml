@@ -1758,7 +1758,7 @@ metafile = true
 
 [[files]]
 file = "mods/owo-lib.pw.toml"
-hash = "9c61fba0bee601127ba4b6675ff3ecdaf2c67e2bed72d653dff7cce17fdb23ea"
+hash = "98f0b32c0c6275f01eafe51eebe34904d4a530c31d4a6f151dbbe5e34766b20f"
 metafile = true
 
 [[files]]
