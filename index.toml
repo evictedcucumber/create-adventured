@@ -1598,7 +1598,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "fb8389cc5c921fc0c758025cb234eb8fed07f305aea0f470f5ebd98041181887"
+hash = "7c822c00b237974a0ca91bb31f056d99fa9a511bc21c946cc0164c95b2be6ebf"
 metafile = true
 
 [[files]]
