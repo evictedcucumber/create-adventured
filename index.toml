@@ -729,6 +729,10 @@ file = "configureddefaults/config/jei/client/default/jei-colors.ini"
 hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
 
 [[files]]
+file = "configureddefaults/config/jei/client/default/jei-debug.ini"
+hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
+
+[[files]]
 file = "configureddefaults/config/jei/jei-client.ini"
 hash = "3691319148dbb9c0f07e18682bdb911279d36e25708ad644db24fbd5cdd7c516"
 
