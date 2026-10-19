@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod_resources","fabric","moonlight:merged_pack","file/Icons v.1.14.zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/MandalasGUI_AddOn+DarkModded_V5.0.zip","file/§6Immersive§8_§6Interfaces§8.zip","file/§6Immersive_Interfaces_Modded.zip","file/Blockier Goat Horn v1.2.zip","file/Fancy Crops v1.3.zip","file/Fine Armoury v1.8.zip","file/Fluffy Carpets v1.1.zip","railways:green_signals","continuity:default","continuity:glass_pane_culling_fix","vanillabackport:freshly_animated","file/FreshAnimations_v1.10.4.zip","file/FA+Player-v1.1.zip","file/FA+All_Extensions-v1.8.1.zip"]
+resourcePacks:["vanilla","mod_resources","fabric","moonlight:merged_pack","file/Icons v.1.14.zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/MandalasGUI_AddOn+DarkModded_V5.0.zip","file/§6Immersive§8_§6Interfaces§8.zip","file/§6Immersive_Interfaces_Modded.zip","file/Blockier Goat Horn v1.2.zip","file/Fancy Crops v1.3.zip","file/Fine Armoury v1.8.zip","file/Fluffy Carpets v1.1.zip","railways:green_signals","continuity:default","continuity:glass_pane_culling_fix","vanillabackport:freshly_animated","file/FreshAnimations_v1.11_1.20+.zip","file/FA+Player-v1.1.zip","file/FA+All_Extensions-v1.8.1.zip","vanillabackport:backported_ost"]
 incompatibleResourcePacks:["file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/MandalasGUI_AddOn+DarkModded_V5.0.zip","railways:green_signals"]
 lastServer:
 lang:en_us
@@ -172,7 +172,8 @@ key_key.jei.showUses:key.keyboard.unknown
 key_key.jei.showUses2:key.keyboard.unknown
 key_key.jei.transferRecipeBookmark:key.keyboard.unknown
 key_key.jei.maxTransferRecipeBookmark:key.keyboard.unknown
-key_key.jei.showBookmarkTooltipFeatures:key.keyboard.unknown
+key_key.jei.transferRecipeGui:key.keyboard.unknown
+key_key.jei.maxTransferRecipeGui:key.keyboard.unknown
 key_key.jei.quickMove:key.keyboard.unknown
 key_key.jei.shareToChat:key.keyboard.unknown
 key_key.jei.clearSearchBar:key.keyboard.unknown
@@ -224,8 +225,8 @@ key_gui.xaero_toggle_pac_chunk_claims:key.keyboard.unknown
 key_treechop.key.toggle_chopping:key.keyboard.unknown
 key_treechop.key.cycle_sneak_behavior:key.keyboard.unknown
 key_treechop.key.open_settings_overlay:key.keyboard.unknown
-key_key.trashslot.toggle:key.keyboard.t
 key_key.inventoryessentials.single_transfer:key.keyboard.unknown
+key_key.trashslot.toggle:key.keyboard.t
 key_key.trashslot.toggle_lock:key.keyboard.unknown
 key_key.trashslot.delete:key.keyboard.unknown
 key_key.trashslot.delete_all:key.keyboard.unknown
@@ -247,11 +248,11 @@ key_gui.xaero_toggle_dimension:key.keyboard.unknown
 key_key.sophisticatedbackpacks.open_backpack:key.keyboard.b
 key_key.sophisticatedbackpacks.inventory_interaction:key.keyboard.unknown
 key_key.sophisticatedbackpacks.tool_swap:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_5:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
-key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_4:key.keyboard.unknown
 key_key.sophisticatedbackpacks.toggle_upgrade_3:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_2:key.keyboard.unknown
+key_key.sophisticatedbackpacks.toggle_upgrade_1:key.keyboard.unknown
 key_key.relics.active_abilities_list:key.keyboard.right.alt
 key_key.relics.research_relic:key.keyboard.left.shift
 key_railways.keyinfo.bogey_menu:key.keyboard.left.alt
@@ -305,3 +306,5 @@ modelPart_right_sleeve:true
 modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
+musicToast:"never"
+musicFrequency:"DEFAULT"
