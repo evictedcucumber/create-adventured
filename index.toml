@@ -249,6 +249,10 @@ file = "configureddefaults/config/attributefix/minecraft/player.sweeping_damage_
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
 
 [[files]]
+file = "configureddefaults/config/attributefix/minecraft/waypoint_receive_range.json"
+hash = "2d8ef79ff6cbf914b4080e290dafd2bcddd8f497cebc08502f657350035ae323"
+
+[[files]]
 file = "configureddefaults/config/attributefix/minecraft/zombie.spawn_reinforcements.json"
 hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
 
