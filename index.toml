@@ -1563,7 +1563,7 @@ metafile = true
 
 [[files]]
 file = "mods/forgified-fabric-api.pw.toml"
-hash = "754e8031b62171909d022af84f968c508549564b6d59b0236ac69fd9057b0168"
+hash = "ac2de83be710c01008d9442e4d28064b6e3d96601c7c89ce36912c378390f6d7"
 metafile = true
 
 [[files]]
