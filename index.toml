@@ -825,6 +825,10 @@ file = "configureddefaults/config/measurements-client.toml"
 hash = "33bf99b8407b9bef4fba28db44569dc14831d410258694e31a74990111ae3421"
 
 [[files]]
+file = "configureddefaults/config/mezz_config/client/default/settings.ini"
+hash = "1febf6ff1d35f4ffe34d6e5444e3c9496155a6abf3f49eb4ef5650d102645249"
+
+[[files]]
 file = "configureddefaults/config/modelfix-client.toml"
 hash = "ae36e7199d4138e363e1565fbb8059984ca0b4f037a3cda7cfc4c15443862db0"
 
