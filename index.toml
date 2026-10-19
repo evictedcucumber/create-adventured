@@ -1353,7 +1353,7 @@ metafile = true
 
 [[files]]
 file = "mods/corpse.pw.toml"
-hash = "451eccf09cdcc620949935132199fcf5410de05950fd284220993e2f84a3ab43"
+hash = "1c30e2bedeb4e8040d1679062aaa24524f3a616a4f36c40b6e701467572616e0"
 metafile = true
 
 [[files]]
