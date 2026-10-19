@@ -1973,7 +1973,7 @@ metafile = true
 
 [[files]]
 file = "mods/vanillabackport.pw.toml"
-hash = "daf3319ccf8ac5b1e88282bde0adbda5a1b7574465e1dd16122fd9f99078b350"
+hash = "05d42d3d2fc4866917c75760a8b3262f8a756fe1b5e48cabf3c80509f3bfaedb"
 metafile = true
 
 [[files]]
