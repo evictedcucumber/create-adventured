@@ -2,20 +2,20 @@
 
 ## Mods
 
-- [3D Skin Layers](https://modrinth.com/project/zV5r3pPn) — 1.11.3
-- [\[EMF\] Entity Model Features](https://modrinth.com/project/4I1XuqiY) — 3.3.11-neoforge-1.21
+- [3D Skin Layers](https://modrinth.com/project/zV5r3pPn) — 1.11.4
+- [\[EMF\] Entity Model Features](https://modrinth.com/project/4I1XuqiY) — 3.3.12-neoforge-1.21
 - [\[ESF\] Entity Sound Features](https://modrinth.com/project/IMuO8COj) — 0.8.2-neoforge-1.21
-- [\[ETF\] Entity Texture Features](https://modrinth.com/project/BVzZfTc1) — 7.2.5-neoforge-1.21
-- [Accessories](https://modrinth.com/project/jtmvUHXj) — 1.1.0-beta.53+1.21.1
-- [Accessories Compatibility Layer](https://modrinth.com/project/ySnjMzLg) — 0.1.12
+- [\[ETF\] Entity Texture Features](https://modrinth.com/project/BVzZfTc1) — 7.2.6-neoforge-1.21
+- [Accessories](https://modrinth.com/project/jtmvUHXj) — 1.1.0-beta.54+1.21.1
+- [Accessories Compatibility Layer](https://modrinth.com/project/ySnjMzLg) — 0.1.13
 - [AI Improvements: Performance Tuning](https://modrinth.com/project/DSVgwcji) — 0.5.3
 - [Ambient Environment](https://modrinth.com/project/DyTvM1dv) — 18.0.0.2
-- [AmbientSounds](https://modrinth.com/project/fM515JnW) — 6.3.10
+- [AmbientSounds](https://modrinth.com/project/fM515JnW) — 6.3.11
 - [Amendments](https://modrinth.com/project/6iTJugQR) — 1.21-2.1.11
 - [Animal Feeding Trough](https://modrinth.com/project/bRFWnJ87) — 1.1.2+1.21(.1)-neoforge
 - [AppleSkin](https://modrinth.com/project/EsAfCjCV) — 3.0.9+mc1.21
 - [Artifacts](https://modrinth.com/project/P0Mu4wcQ) — 13.2.5
-- [AsyncParticles](https://modrinth.com/project/c3onkd5k) — 21.1.4.7
+- [AsyncParticles](https://modrinth.com/project/c3onkd5k) — 21.1.4.10
 - [AttributeFix](https://modrinth.com/project/lOOpEntO) — 21.1.3
 - [BadOptimizations](https://modrinth.com/project/g96Z4WVZ) — 2.4.1
 - [Better Block Entities](https://modrinth.com/project/ONZm0H7Y) — 1.3.4+mc1.21.1
@@ -29,7 +29,7 @@
 - [Configured Defaults](https://modrinth.com/project/SISoSFPP) — v21.1.3-1.21.1-NeoForge
 - [Continuity](https://modrinth.com/project/1IjD5062) — 3.0.0+1.21.neoforge
 - [Controlling](https://modrinth.com/project/xv94TkTM) — 19.0.5
-- [Corpse](https://modrinth.com/project/WrpuIfhw) — neoforge-1.21.1-1.1.13
+- [Corpse](https://modrinth.com/project/WrpuIfhw) — neoforge-1.21.1-1.1.21
 - [Corpse x Curios API Compat](https://modrinth.com/project/pJGcKPh1) — 3.1.3
 - [Create](https://modrinth.com/project/LNytGWDc) — 6.0.10+mc1.21.1
 - [Create Cobblestone](https://modrinth.com/project/ihpnEd80) — 1.5.0+neoforge-1.21.1-153
@@ -63,8 +63,8 @@
 - [EMI Addon: Extra Mod Integrations](https://modrinth.com/project/bpRHnWUb) — 1.0.3+1.21.1.neoforge
 - [EMI++](https://modrinth.com/project/AWMWYMwC) — 2.1.0
 - [Entity Culling](https://modrinth.com/project/NNAgCjsB) — 1.11.3
-- [Every Compat (Stone Zone)](https://modrinth.com/project/uYwn8IP5) — 1.21-2.11.17-neoforge
-- [Every Compat (Wood Good)](https://modrinth.com/project/eiktJyw1) — 1.21-2.11.53
+- [Every Compat (Stone Zone)](https://modrinth.com/project/uYwn8IP5) — 1.21-2.11.20
+- [Every Compat (Wood Good)](https://modrinth.com/project/eiktJyw1) — 1.21-2.11.54
 - [FancyMenu](https://modrinth.com/project/Wq5SjeWM) — 3.9.14-1.21.1-neoforge
 - [Farmer's Cutting: Quark](https://modrinth.com/project/rH2QzhPh) — 1.21.1-1.0+mod
 - [Farmer's Delight](https://modrinth.com/project/R2OftAxM) — 1.21.1-1.3.4
@@ -75,7 +75,7 @@
 - [GlitchCore](https://modrinth.com/project/s3dmwKy5) — 2.1.0.2
 - [Handcrafted](https://modrinth.com/project/pJmCFF0p) — 4.0.3
 - [HT's TreeChop](https://modrinth.com/project/gHoB7SHO) — 0.19.3
-- [ImmediatelyFast](https://modrinth.com/project/5ZwdcRci) — 1.6.14+1.21.1-neoforge
+- [ImmediatelyFast](https://modrinth.com/project/5ZwdcRci) — 1.6.15+1.21.1-neoforge
 - [Inventory Essentials](https://modrinth.com/project/Boon8xwi) — 21.1.20+neoforge-1.21.1
 - [Inventory Interactions](https://modrinth.com/project/FCzmUKBr) — 2.2.0+1.21.1+neoforge
 - [Inventory Particles](https://modrinth.com/project/XYnKrsxH) — 3.2.0+1.21.1+neoforge
@@ -85,17 +85,18 @@
 - [Krypton Reno](https://modrinth.com/project/JkxWVYwU) — 0.2.28.1-1.21.1
 - [LambDynamicLights - Dynamic Lights](https://modrinth.com/project/yBW8D80W) — 4.8.11+1.21.1
 - [Legendary Tooltips](https://modrinth.com/project/atHH8NyV) — 1.5.5
-- [Let Me Despawn](https://modrinth.com/project/vE2FN5qn) — 1.5.0
+- [Let Me Despawn](https://modrinth.com/project/vE2FN5qn) — 1.26.10.2
 - [Lithium](https://modrinth.com/project/gvQqBUqZ) — mc1.21.1-0.15.4-neoforge
 - [Lootr](https://modrinth.com/project/EltpO5cN) — 1.21.1-1.11.38.127
 - [Measurements](https://modrinth.com/project/wLINU2AB) — 3.0.3
+- [MezzConfig](https://modrinth.com/project/7tEfOcA7) — 0.6.8
 - [Model Gap Fix](https://modrinth.com/project/QdG47OkI) — 1.21-1.10
 - [ModernFix](https://modrinth.com/project/nmDcB62a) — 5.27.26+mc1.21.1
 - [More Culling](https://modrinth.com/project/51shyZVL) — 1.0.10
 - [Mouse Tweaks](https://modrinth.com/project/aC3cM3Vq) — 1.21-2.26.1-neoforge
 - [NetherPortalFix](https://modrinth.com/project/nPZr02ET) — 21.1.1+neoforge-1.21.1
 - [Ok Zoomer - It's Zoom!](https://modrinth.com/project/aXf2OSFU) — 10.0.0-beta.13+neo
-- [Open Parties and Claims](https://modrinth.com/project/gF3BGWvG) — neoforge-1.21.1-0.32.7
+- [Open Parties and Claims](https://modrinth.com/project/gF3BGWvG) — neoforge-1.21.1-0.33.0
 - [Particle Core](https://modrinth.com/project/RSeLon5O) — 0.3.3+1.21+neoforge
 - [Particle Effects](https://modrinth.com/project/PLAGcSFJ) — 1.6.0+1.21.1+neoforge
 - [Perception](https://modrinth.com/project/P8STLvzB) — 0.2.1
@@ -117,18 +118,18 @@
 - [ServerCore](https://modrinth.com/project/4WWQxlQP) — 1.5.19+1.21.1
 - [Sodium](https://modrinth.com/project/AANobbMI) — mc1.21.1-0.8.13-neoforge
 - [Sodium Extra](https://modrinth.com/project/PtjYWJkn) — mc1.21.1-0.9.4+neoforge
-- [Sophisticated Backpacks](https://modrinth.com/project/TyCTlI4b) — 1.21.1-3.26.9.2195
-- [Sophisticated Backpacks Create Integration](https://modrinth.com/project/s85zLEDe) — 1.21.1-0.2.2.188
+- [Sophisticated Backpacks](https://modrinth.com/project/TyCTlI4b) — 1.21.1-3.26.12.2208
+- [Sophisticated Backpacks Create Integration](https://modrinth.com/project/s85zLEDe) — 1.21.1-0.2.3.194
 - [Sound Physics Remastered](https://modrinth.com/project/qyVF9oeo) — neoforge-1.21.1-1.5.1
 - [Steam 'n' Rails Neoforge](https://modrinth.com/project/L3Jv0QZI) — 0.2.1+neoforge-mc1.21.1
 - [Storage Drawers](https://modrinth.com/project/guitPqEi) — 1.21.1-13.11.4
-- [Supplementaries](https://modrinth.com/project/fFEIiSDQ) — 1.21.1-4.0.1
+- [Supplementaries](https://modrinth.com/project/fFEIiSDQ) — 1.21.1-4.0.2
 - [TorchMaster](https://modrinth.com/project/Tl8ESrhX) — 21.1.13-release
 - [Towns and Towers](https://modrinth.com/project/DjLobEOy) — 1.13.11
-- [Trade Cycling](https://modrinth.com/project/qpPoAL6m) — neoforge-1.21.1-1.0.22
+- [Trade Cycling](https://modrinth.com/project/qpPoAL6m) — neoforge-1.21.1-1.0.23
 - [TrashSlot](https://modrinth.com/project/vRYk0bv7) — 21.1.11+neoforge-1.21.1
 - [Traveler's Titles](https://modrinth.com/project/JtifUr64) — 1.21.1-NeoForge-5.1.3
-- [Vanilla Backport](https://modrinth.com/project/6xwxDTgf) — 1.1.7.10
+- [Vanilla Backport](https://modrinth.com/project/6xwxDTgf) — 1.2
 - [VeinMiner](https://modrinth.com/project/OhduvhIc) — 2.11.2
 - [VeinMiner Enchantment](https://modrinth.com/project/4sP0LXxp) — 2.11.2
 - [Visuality: Reforged](https://modrinth.com/project/z13R7Et1) — 3.0.0
@@ -146,7 +147,7 @@
 - [(Bee's) Fancy Crops](https://modrinth.com/project/UGEVQ6t9) — 1.3
 - [(Bee's) Fine Armory](https://modrinth.com/project/H0Q0y5Fn) — 1.8
 - [(Bee's) Fluffy Carpets and Wool](https://modrinth.com/project/YvVQg79k) — 1.1
-- [Fresh Animations](https://modrinth.com/project/50dA9Sha) — 1.10.4
+- [Fresh Animations](https://modrinth.com/project/50dA9Sha) — 1.11.0
 - [Fresh Animations: Extensions](https://modrinth.com/project/YAVTU8mK) — 1.8.1
 - [Fresh Animations: Player Extension](https://modrinth.com/project/TAIMVZCL) — 1.1.0
 - [Icons](https://modrinth.com/project/O7z3QKAG) — 1.14
