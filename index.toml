@@ -862,7 +862,7 @@ hash = "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0"
 
 [[files]]
 file = "configureddefaults/config/neoforge-common.toml"
-hash = "9a37b540949c01f7edaeaf947d4226b69f819fa1c095b13c143bb6bb71f5806b"
+hash = "f84d85b1819cca0eb93e05d8e74502388202c04ba8c23da730c2b7747c4f316f"
 
 [[files]]
 file = "configureddefaults/config/neoforge-server.toml"
