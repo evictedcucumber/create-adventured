@@ -1928,7 +1928,7 @@ metafile = true
 
 [[files]]
 file = "mods/supplementaries.pw.toml"
-hash = "a3a6de144619da75378ec09dcaa0f68d47d3c9a903a26716fbc7f4d0211b05eb"
+hash = "de8fa3d12664b5094a0db5fe86a0aad7028050b0fa518c4d0b8e5669ac081683"
 metafile = true
 
 [[files]]
