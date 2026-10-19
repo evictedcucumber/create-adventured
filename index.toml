@@ -1533,7 +1533,7 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "bf31441ce3939c5c2b63dc92dcc9d91251eaeb2a0ebd1dd60ffbe024a1c3d511"
+hash = "3e97a75a9fdd37ef155e46e6ee26c30b0f08c0cf3da1ef8f93bddf4e2c492cbf"
 metafile = true
 
 [[files]]

@@ -1,61 +1,21 @@
 name = "Every Compat (Wood Good)"
-filename = "everycomp-1.21-2.11.53-neoforge.jar"
-version = "1.21-2.11.53"
+filename = "everycomp-1.21-2.11.54-neoforge.jar"
+version = "1.21-2.11.54"
 side = "both"
 config-files = ["config/everycomp-client.toml", "config/everycomp-common.toml", "config/everycomp-entries.toml", "config/everycomp-hazardous.toml"]
 
 [download]
-url = "https://cdn.modrinth.com/data/eiktJyw1/versions/yWh6uzwg/everycomp-1.21-2.11.53-neoforge.jar"
+url = "https://cdn.modrinth.com/data/eiktJyw1/versions/Zhg9H64v/everycomp-1.21-2.11.54-neoforge.jar"
 hash-format = "sha512"
-hash = "b21703a59cad75445dbcfa1849976aecf6730eddc5a29aec2fe379c135108ad7d8010a77317d0f0bcff93629bbef3a5701602a7e443f59126e4431bcef7030f8"
+hash = "832ba719252aeda40bd93bf58a37ff217fb8f9bc5ca0c28031b901fbe70f693a6fa1da1812cf3ef3f19686428576eaefa706c0f464cce20505e928ef03fec4f0"
 
 [update]
 [update.modrinth]
 mod-id = "eiktJyw1"
-version = "yWh6uzwg"
+version = "Zhg9H64v"
 
 [[dependencies]]
-id = "v259p1An"
-type = "optional"
-
-[[dependencies]]
-id = "vt0VyseM"
-type = "optional"
-
-[[dependencies]]
-id = "oHGMwNDR"
-type = "optional"
-
-[[dependencies]]
-id = "NSnRfjks"
-type = "optional"
-
-[[dependencies]]
-id = "BAscRYKm"
-type = "optional"
-
-[[dependencies]]
-id = "rv1sovni"
-type = "optional"
-
-[[dependencies]]
-id = "B8jaH3P1"
-type = "optional"
-
-[[dependencies]]
-id = "Nw0MStSd"
-type = "optional"
-
-[[dependencies]]
-id = "LNytGWDc"
-type = "optional"
-
-[[dependencies]]
-id = "BOCJKD49"
-type = "optional"
-
-[[dependencies]]
-id = "XRnFyRWZ"
+id = "hevpK888"
 type = "optional"
 
 [[dependencies]]
@@ -63,63 +23,15 @@ id = "jA6GVA7Y"
 type = "optional"
 
 [[dependencies]]
+id = "C7I0BCni"
+type = "optional"
+
+[[dependencies]]
+id = "Tkikq67H"
+type = "optional"
+
+[[dependencies]]
 id = "n2fvCDlM"
-type = "optional"
-
-[[dependencies]]
-id = "aRYbAuWe"
-type = "optional"
-
-[[dependencies]]
-id = "2raGoXFz"
-type = "optional"
-
-[[dependencies]]
-id = "cO40ZIg3"
-type = "optional"
-
-[[dependencies]]
-id = "AXNDNPpm"
-type = "optional"
-
-[[dependencies]]
-id = "wvMc8AJt"
-type = "optional"
-
-[[dependencies]]
-id = "20zpzIT1"
-type = "optional"
-
-[[dependencies]]
-id = "AtUSM5mt"
-type = "optional"
-
-[[dependencies]]
-id = "RG50cUrX"
-type = "optional"
-
-[[dependencies]]
-id = "eiXYWB7J"
-type = "optional"
-
-[[dependencies]]
-id = "twkfQtEc"
-type = "required"
-
-[[dependencies]]
-id = "uYwn8IP5"
-type = "optional"
-
-[[dependencies]]
-id = "hevpK888"
-type = "optional"
-
-[[dependencies]]
-id = "NTFyR6MX"
-type = "optional"
-
-[[dependencies]]
-id = "HKKqmr2p"
 type = "optional"
 
 [[dependencies]]
@@ -127,27 +39,19 @@ id = "t6BIRVZn"
 type = "optional"
 
 [[dependencies]]
-id = "qnQsVE2z"
-type = "optional"
-
-[[dependencies]]
 id = "GURcjz8O"
 type = "optional"
 
 [[dependencies]]
-id = "w4an97C2"
+id = "AtUSM5mt"
 type = "optional"
 
 [[dependencies]]
-id = "X0EQDtMs"
+id = "pJmCFF0p"
 type = "optional"
 
 [[dependencies]]
-id = "6uw892ih"
-type = "optional"
-
-[[dependencies]]
-id = "kNxa8z3e"
+id = "M7N4aD7O"
 type = "optional"
 
 [[dependencies]]
@@ -155,11 +59,67 @@ id = "GmwLse2I"
 type = "optional"
 
 [[dependencies]]
+id = "NSnRfjks"
+type = "optional"
+
+[[dependencies]]
+id = "qmCh2PxS"
+type = "optional"
+
+[[dependencies]]
+id = "cO40ZIg3"
+type = "optional"
+
+[[dependencies]]
+id = "VRLhWB91"
+type = "optional"
+
+[[dependencies]]
+id = "BAscRYKm"
+type = "optional"
+
+[[dependencies]]
+id = "sTqfznK6"
+type = "optional"
+
+[[dependencies]]
 id = "sMKSn3I6"
 type = "optional"
 
 [[dependencies]]
-id = "pJmCFF0p"
+id = "NTFyR6MX"
+type = "optional"
+
+[[dependencies]]
+id = "oHGMwNDR"
+type = "optional"
+
+[[dependencies]]
+id = "uYwn8IP5"
+type = "optional"
+
+[[dependencies]]
+id = "kNxa8z3e"
+type = "optional"
+
+[[dependencies]]
+id = "XRnFyRWZ"
+type = "optional"
+
+[[dependencies]]
+id = "HKKqmr2p"
+type = "optional"
+
+[[dependencies]]
+id = "vt0VyseM"
+type = "optional"
+
+[[dependencies]]
+id = "Nw0MStSd"
+type = "optional"
+
+[[dependencies]]
+id = "ulloLmqG"
 type = "optional"
 
 [[dependencies]]
@@ -171,27 +131,63 @@ id = "C341qvJ5"
 type = "optional"
 
 [[dependencies]]
-id = "aQ7h7gal"
+id = "xejiztgi"
 type = "optional"
+
+[[dependencies]]
+id = "rv1sovni"
+type = "optional"
+
+[[dependencies]]
+id = "RG50cUrX"
+type = "optional"
+
+[[dependencies]]
+id = "20zpzIT1"
+type = "optional"
+
+[[dependencies]]
+id = "LNytGWDc"
+type = "optional"
+
+[[dependencies]]
+id = "B8jaH3P1"
+type = "optional"
+
+[[dependencies]]
+id = "twkfQtEc"
+type = "required"
 
 [[dependencies]]
 id = "2vsx0HYf"
 type = "optional"
 
 [[dependencies]]
-id = "C7I0BCni"
+id = "wvMc8AJt"
 type = "optional"
 
 [[dependencies]]
-id = "qmCh2PxS"
+id = "eiXYWB7J"
 type = "optional"
 
 [[dependencies]]
-id = "ulloLmqG"
+id = "X0EQDtMs"
 type = "optional"
 
 [[dependencies]]
-id = "VRLhWB91"
+id = "aRYbAuWe"
+type = "optional"
+
+[[dependencies]]
+id = "aQ7h7gal"
+type = "optional"
+
+[[dependencies]]
+id = "BOCJKD49"
+type = "optional"
+
+[[dependencies]]
+id = "v259p1An"
 type = "optional"
 
 [[dependencies]]
@@ -199,21 +195,25 @@ id = "R2OftAxM"
 type = "optional"
 
 [[dependencies]]
-id = "xejiztgi"
+id = "qnQsVE2z"
 type = "optional"
 
 [[dependencies]]
-id = "sTqfznK6"
+id = "6uw892ih"
+type = "optional"
+
+[[dependencies]]
+id = "2raGoXFz"
+type = "optional"
+
+[[dependencies]]
+id = "AXNDNPpm"
+type = "optional"
+
+[[dependencies]]
+id = "w4an97C2"
 type = "optional"
 
 [[dependencies]]
 id = "OSDpLd82"
-type = "optional"
-
-[[dependencies]]
-id = "Tkikq67H"
-type = "optional"
-
-[[dependencies]]
-id = "M7N4aD7O"
 type = "optional"
