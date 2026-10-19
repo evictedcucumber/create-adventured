@@ -1163,7 +1163,7 @@ metafile = true
 
 [[files]]
 file = "mods/accessories-compat-layer.pw.toml"
-hash = "a2bc87adb1e992dfeff356e73a824c2dcc49062d9e2aee63d9fa622c52fd3422"
+hash = "e6fb10e6d2e5ce85372e353f3d6ccdc93b1101619699483c2154d0a6588dad12"
 metafile = true
 
 [[files]]
