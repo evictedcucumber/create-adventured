@@ -1082,7 +1082,7 @@ hash = "a50b4ca77d21ae105e68560c1af694125ea06360374c82e87f4da54b7ecfa51d"
 
 [[files]]
 file = "configureddefaults/config/vanillabackport-client.toml"
-hash = "52908e6b607acb0132818d29fd7c2fcaf02dbc8b743c509400db8f65f1e00eb1"
+hash = "57884b81ab880f91edf1be6d95e69e9b841ef4ebcdb691611e1c11368fc410af"
 
 [[files]]
 file = "configureddefaults/config/vanillabackport-common.toml"
