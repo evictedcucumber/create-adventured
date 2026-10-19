@@ -116,6 +116,7 @@
 - [ScalableLux](https://modrinth.com/project/Ps1zyz6x) — 0.1.0.1+neoforge.1cb1e91
 - [Serene Seasons](https://modrinth.com/project/e0bNACJD) — 10.1.0.9
 - [ServerCore](https://modrinth.com/project/4WWQxlQP) — 1.5.19+1.21.1
+- [Shuffle](https://modrinth.com/project/WUvGZLgB) — 21.1.0-neoforge
 - [Sodium](https://modrinth.com/project/AANobbMI) — mc1.21.1-0.8.13-neoforge
 - [Sodium Extra](https://modrinth.com/project/PtjYWJkn) — mc1.21.1-0.9.4+neoforge
 - [Sophisticated Backpacks](https://modrinth.com/project/TyCTlI4b) — 1.21.1-3.26.12.2208
