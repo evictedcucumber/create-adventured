@@ -66,7 +66,7 @@ hash = "7127a276c7305371397053cd8d0833e6825c828850626e4067b9fed1430ed217"
 
 [[files]]
 file = "configureddefaults/config/asyncparticles/asyncparticles.json"
-hash = "b6e37d8e8f0e47b030296c528e0875b5f1a609cc26766ae110144bec151155e3"
+hash = "f68efef2427314d3d1828c5ca5a46a3abe3b0ec7463e0cf5e817e2f35fa3f66c"
 
 [[files]]
 file = "configureddefaults/config/attributefix/artifacts/generic.attack_burning_duration.json"
