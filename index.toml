@@ -1183,7 +1183,7 @@ metafile = true
 
 [[files]]
 file = "mods/almanac.pw.toml"
-hash = "ee9e91a420550bbcbad793f27fa2d0cfbf2464de0b253a39b12a3d7edeb3d126"
+hash = "2b52071cd989ae2c92f354162695371ab938b3bacc84540b3d7c3344d111d933"
 metafile = true
 
 [[files]]
