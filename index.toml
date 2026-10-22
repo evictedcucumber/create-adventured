@@ -1856,7 +1856,7 @@ metafile = true
 
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
-hash = "da5ff09eaeaf59e5b14535bde3f28f56caafc67fd3dc3b8305351de75966d155"
+hash = "ef71d62cc1cd9003da557c6198092b227c8d21024198dcbd0c14e03d6af46af9"
 metafile = true
 
 [[files]]
