@@ -58,7 +58,7 @@ hash = "1973b311d28f74b3ff23a31ef0fe62e00ebe7e9c0c0f48fbcd52208ae9dc9f8c"
 
 [[files]]
 file = "configureddefaults/config/amendments-common.toml"
-hash = "66c80f36824a81c0effde8cc348ded496c00b869f89079c81fe44e49b646ec56"
+hash = "702ea39d5b379ed148bb6c7404dc04c641ca980dd02de3656d220f433b37be75"
 
 [[files]]
 file = "configureddefaults/config/appleskin-client.toml"
