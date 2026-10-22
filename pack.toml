@@ -6,7 +6,7 @@ pack-format = "evictedcucumber-packwiz:1.0.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e24473f518a9153b3289cd1ab939d5cc5c9a26a7c9dce6ddceb6d0ac0b76147c"
+hash = "76dc31f28c0188535e7a0092d241332295bd79f68f55059205635688d30c6141"
 
 [versions]
 minecraft = "1.21.1"
