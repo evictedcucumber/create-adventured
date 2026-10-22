@@ -1976,7 +1976,7 @@ metafile = true
 
 [[files]]
 file = "mods/stone-zone.pw.toml"
-hash = "0b99e4c95776c7cb42f64773ad1f3862b06c1fe6fe59ea306b1077d1c40b74e8"
+hash = "c2f7bbcd4e2906a9513b3355238828e3e4833627794b06461f9b89caebc5d440"
 metafile = true
 
 [[files]]
