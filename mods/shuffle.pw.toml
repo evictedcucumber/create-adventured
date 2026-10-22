@@ -2,7 +2,7 @@ name = "Shuffle"
 filename = "shuffle-neoforge-21.1.0.jar"
 version = "21.1.0-neoforge"
 side = "client"
-config-files = []
+config-files = ["config/shuffle.json"]
 
 [download]
 url = "https://cdn.modrinth.com/data/WUvGZLgB/versions/c2CBLjgR/shuffle-neoforge-21.1.0.jar"

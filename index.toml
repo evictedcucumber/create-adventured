@@ -1945,7 +1945,7 @@ metafile = true
 
 [[files]]
 file = "mods/shuffle.pw.toml"
-hash = "ca40e097d8cbbac40db358bbfa5d9f48abae3ccf4f29edc28d450dfff80a24a8"
+hash = "cbfb3ccfeebca850b13193287f1ab92a19b5a9e4b53de273d550eabf3ee9804d"
 metafile = true
 
 [[files]]

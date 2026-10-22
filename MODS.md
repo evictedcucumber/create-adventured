@@ -11,7 +11,7 @@
 - [AI Improvements: Performance Tuning](https://modrinth.com/project/DSVgwcji) — 0.5.3
 - [Ambient Environment](https://modrinth.com/project/DyTvM1dv) — 18.0.0.2
 - [AmbientSounds](https://modrinth.com/project/fM515JnW) — 6.3.11
-- [Amendments](https://modrinth.com/project/6iTJugQR) — 1.21-2.1.11
+- [Amendments](https://modrinth.com/project/6iTJugQR) — 1.21-2.2.0
 - [Animal Feeding Trough](https://modrinth.com/project/bRFWnJ87) — 1.1.2+1.21(.1)-neoforge
 - [AppleSkin](https://modrinth.com/project/EsAfCjCV) — 3.0.9+mc1.21
 - [Artifacts](https://modrinth.com/project/P0Mu4wcQ) — 13.2.5
@@ -35,7 +35,7 @@
 - [Create Cobblestone](https://modrinth.com/project/ihpnEd80) — 1.5.0+neoforge-1.21.1-153
 - [Create Cobblestone deepslate generators](https://modrinth.com/project/F2XXc3ws) — 1.4.6-neoforge+1.21.1+mod
 - [Create Deco](https://modrinth.com/project/sMvUb4Rb) — 2.1.3
-- [Create Encased](https://modrinth.com/project/hSSqdyU1) — 1.21.1-1.9.0-ht3
+- [Create Encased](https://modrinth.com/project/hSSqdyU1) — 1.21.1-1.10.0
 - [Create Jetpack](https://modrinth.com/project/UbFnAd4l) — 5.2.1
 - [Create: Bells & Whistles](https://modrinth.com/project/gJ5afkVv) — v0.4.7-1.21.1
 - [Create: Blocks & Bogies](https://modrinth.com/project/j4ARnQwY) — 1.0.8-1.21.1
@@ -63,8 +63,8 @@
 - [EMI Addon: Extra Mod Integrations](https://modrinth.com/project/bpRHnWUb) — 1.0.3+1.21.1.neoforge
 - [EMI++](https://modrinth.com/project/AWMWYMwC) — 2.1.0
 - [Entity Culling](https://modrinth.com/project/NNAgCjsB) — 1.11.3
-- [Every Compat (Stone Zone)](https://modrinth.com/project/uYwn8IP5) — 1.21-2.11.20
-- [Every Compat (Wood Good)](https://modrinth.com/project/eiktJyw1) — 1.21-2.11.54
+- [Every Compat (Stone Zone)](https://modrinth.com/project/uYwn8IP5) — 1.21-2.11.21
+- [Every Compat (Wood Good)](https://modrinth.com/project/eiktJyw1) — 1.21-2.11.55
 - [FancyMenu](https://modrinth.com/project/Wq5SjeWM) — 3.9.14-1.21.1-neoforge
 - [Farmer's Cutting: Quark](https://modrinth.com/project/rH2QzhPh) — 1.21.1-1.0+mod
 - [Farmer's Delight](https://modrinth.com/project/R2OftAxM) — 1.21.1-1.3.4
@@ -119,9 +119,9 @@
 - [Shuffle](https://modrinth.com/project/WUvGZLgB) — 21.1.0-neoforge
 - [Sodium](https://modrinth.com/project/AANobbMI) — mc1.21.1-0.8.13-neoforge
 - [Sodium Extra](https://modrinth.com/project/PtjYWJkn) — mc1.21.1-0.9.4+neoforge
-- [Sophisticated Backpacks](https://modrinth.com/project/TyCTlI4b) — 1.21.1-3.26.12.2208
+- [Sophisticated Backpacks](https://modrinth.com/project/TyCTlI4b) — 1.21.1-3.26.14.2222
 - [Sophisticated Backpacks Create Integration](https://modrinth.com/project/s85zLEDe) — 1.21.1-0.2.3.194
-- [Sound Physics Remastered](https://modrinth.com/project/qyVF9oeo) — neoforge-1.21.1-1.5.1
+- [Sound Physics Remastered](https://modrinth.com/project/qyVF9oeo) — neoforge-1.21.1-1.5.2
 - [Steam 'n' Rails Neoforge](https://modrinth.com/project/L3Jv0QZI) — 0.2.1+neoforge-mc1.21.1
 - [Storage Drawers](https://modrinth.com/project/guitPqEi) — 1.21.1-13.11.4
 - [Supplementaries](https://modrinth.com/project/fFEIiSDQ) — 1.21.1-4.0.2
@@ -148,7 +148,7 @@
 - [(Bee's) Fancy Crops](https://modrinth.com/project/UGEVQ6t9) — 1.3
 - [(Bee's) Fine Armory](https://modrinth.com/project/H0Q0y5Fn) — 1.8
 - [(Bee's) Fluffy Carpets and Wool](https://modrinth.com/project/YvVQg79k) — 1.1
-- [Fresh Animations](https://modrinth.com/project/50dA9Sha) — 1.11.0
+- [Fresh Animations](https://modrinth.com/project/50dA9Sha) — 1.11.1
 - [Fresh Animations: Extensions](https://modrinth.com/project/YAVTU8mK) — 1.8.1
 - [Fresh Animations: Player Extension](https://modrinth.com/project/TAIMVZCL) — 1.1.0
 - [Icons](https://modrinth.com/project/O7z3QKAG) — 1.14
