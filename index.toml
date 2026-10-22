@@ -1206,7 +1206,7 @@ hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
 
 [[files]]
 file = "configureddefaults/options.txt"
-hash = "0cdd2d41bbabfaf038330e0e56554ab2a867bc1fb53e40f994683682d2b12fe5"
+hash = "edcbbb544355c37808e6d0977b05c478554a5c79f5aac85254b445556c334c44"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
