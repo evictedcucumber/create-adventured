@@ -414,7 +414,7 @@ hash = "bce3e041f9d13dc8b35ce61bf5726088da2a243b9d6c9e9509036977a415a0a1"
 
 [[files]]
 file = "configureddefaults/config/createcasing-common.toml"
-hash = "5f4a83fc973fa38d1cd8cdce6278495f1aac457ca64a516e3744860eeb5a52f3"
+hash = "61b256454b85a8f6c919657c744e9dc3085eac8b4012864a66c9c02daaa4291b"
 
 [[files]]
 file = "configureddefaults/config/createcobblestone-common.toml"
