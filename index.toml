@@ -1745,7 +1745,7 @@ metafile = true
 
 [[files]]
 file = "mods/lmd.pw.toml"
-hash = "524109332dc3997225aeb03217b112ebcae7b7b4b36d1efe354b19d686c82335"
+hash = "a1ddd2052181aa67d8c40b27481cd7eb068d38538165cb3194b1c4c1299f4903"
 metafile = true
 
 [[files]]
