@@ -1865,7 +1865,7 @@ metafile = true
 
 [[files]]
 file = "mods/quark.pw.toml"
-hash = "80e8b0da034c59f88d4ddc484ada08dd030cb27825cc82aa3796b0f2a25f17fa"
+hash = "5395c99c841092a9c619bad960960a7f6f8b318c5b2ab55b5870c391cacf4d37"
 metafile = true
 
 [[files]]
