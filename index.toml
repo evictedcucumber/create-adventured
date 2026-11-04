@@ -1775,7 +1775,7 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "5bd2b0a2f915971091c813728197cb817c3a422ae6e219d839ad246701395bf7"
+hash = "e34b5d984ca9faa65c1058ad33fcf1e716fa5a32d14dc1ebbceb13d6989d82aa"
 metafile = true
 
 [[files]]
