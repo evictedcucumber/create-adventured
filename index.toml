@@ -1425,7 +1425,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-cobblestone.pw.toml"
-hash = "b643bb7caff3879229bdd5f5b3ac9d5ac13edbac83166265b209da9c600e845d"
+hash = "d1b95174a22a3d6045db249c2425cf86dcc9196e956d828f136bf9557523445b"
 metafile = true
 
 [[files]]
