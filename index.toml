@@ -1970,7 +1970,7 @@ metafile = true
 
 [[files]]
 file = "mods/sophisticated-core.pw.toml"
-hash = "81abe79b867fcb7a9b841ef24db37b77e36d6570813a0bea5c89e90fefe75c43"
+hash = "340bf47fa5fe2ac0dbf732b9443c4a77f11da18c41784fcb6ed3c7914ef9368d"
 metafile = true
 
 [[files]]
