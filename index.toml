@@ -1505,7 +1505,7 @@ metafile = true
 
 [[files]]
 file = "mods/creativecore.pw.toml"
-hash = "8fa1541e1c94a8a50276b9df738dbfed092ed1e90a953b193328afee57cdffe7"
+hash = "ae77134f4bd44603377f34faad211a268a4fb094d04477b77a053f48a32aef74"
 metafile = true
 
 [[files]]
