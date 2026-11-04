@@ -1580,7 +1580,7 @@ metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "9344c832b0bc1508d81b627626b583d0c5f721d8bc68b045867da838d8980ab8"
+hash = "07cc9d518501d985e61fc94ec602cd966ed606288dcc9649bcaf0ad0fcc11b51"
 metafile = true
 
 [[files]]
