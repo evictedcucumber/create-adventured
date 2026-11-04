@@ -54,7 +54,7 @@ hash = "c98f572839ace55b0792042fa4b984311e7d876abdaccfc8a4694f5bebad766c"
 
 [[files]]
 file = "configureddefaults/config/amendments-client.toml"
-hash = "1973b311d28f74b3ff23a31ef0fe62e00ebe7e9c0c0f48fbcd52208ae9dc9f8c"
+hash = "b149cf9d812fbd073a750e72cb7d2310a564cee98b0adbaaab12ff221a2b1bdd"
 
 [[files]]
 file = "configureddefaults/config/amendments-common.toml"
