@@ -1330,7 +1330,7 @@ metafile = true
 
 [[files]]
 file = "mods/c2me-neoforge.pw.toml"
-hash = "65480c7f7a0131d85a4953d6d2164841e3d0fafd1c022bda55d8626a236cf406"
+hash = "cfbe7e27895e82007956d524d44adc5f70e1e21f16193d8053eb1040752a8012"
 metafile = true
 
 [[files]]
