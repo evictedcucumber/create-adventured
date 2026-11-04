@@ -10,7 +10,7 @@ hash = "d12c521fbb3e6b7af3c943dc3b754a37e9f7d6a73de781bcd00c3c1c1ff5cc97"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.262"
+neoforge = "21.1.265"
 
 [config-files]
 neoforge = ["config/fml.toml", "config/neoforge-client.toml", "config/neoforge-common.toml", "config/neoforge-server.toml"]
