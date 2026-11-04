@@ -1455,7 +1455,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-encased.pw.toml"
-hash = "72a6db9f014168027b71e74f00ee08c77a3e3a665e5d17cfd5dfd3591c43ea4a"
+hash = "9584fa684f1b987f5694eebbc2a6ce9e54236374ffccc00bc8e21c22c6d9b24e"
 metafile = true
 
 [[files]]
