@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod_resources","fabric","moonlight:merged_pack","file/Icons v.1.14.zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/MandalasGUI_AddOn+DarkModded_V5.0.zip","file/§6Immersive§8_§6Interfaces§8.zip","file/§6Immersive_Interfaces_Modded.zip","supplementaries:darker_ropes","file/Blockier Goat Horn v1.2.zip","file/Fancy Crops v1.3.zip","file/Fine Armoury v1.8.zip","file/Fluffy Carpets v1.1.zip","railways:green_signals","continuity:default","continuity:glass_pane_culling_fix","vanillabackport:freshly_animated","file/FreshAnimations_v1.11.1_1.20+.zip","file/FA+Player-v1.1.zip","file/FA+All_Extensions-v1.8.1.zip","vanillabackport:backported_ost"]
+resourcePacks:["vanilla","mod_resources","fabric","moonlight:merged_pack","file/Icons v.1.14.zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/MandalasGUI_AddOn+DarkModded_V5.0.zip","file/§6Immersive§8_§6Interfaces§8.zip","file/§6Immersive_Interfaces_Modded.zip","supplementaries:darker_ropes","file/Blockier Goat Horn v1.2.zip","file/Fancy Crops v1.3.zip","file/Fine Armoury v1.8.zip","file/Fluffy Carpets v1.1.zip","railways:green_signals","continuity:default","continuity:glass_pane_culling_fix","vanillabackport:freshly_animated","file/FreshAnimations_v1.11.2_1.20+.zip","file/FA+All_Extensions-v1.10.1.zip","file/FA+Player-v1.1.zip","vanillabackport:backported_ost"]
 incompatibleResourcePacks:["file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/MandalasGUI_AddOn+DarkModded_V5.0.zip","railways:green_signals"]
 lastServer:
 lang:en_us
@@ -125,8 +125,8 @@ key_lambdynlights.key.toggle_fps_dynamic_lighting:key.keyboard.unknown
 key_key.modernfix.config:key.keyboard.unknown
 key_quark.keybind.autorun:key.keyboard.unknown
 key_quark.keybind.back:key.keyboard.unknown
-key_quark.keybind.camera_mode:key.keyboard.unknown
 key_supplementaries.keybind.quiver:key.keyboard.v
+key_quark.keybind.camera_mode:key.keyboard.unknown
 key_quark.keybind.transfer_insert:key.keyboard.unknown
 key_quark.keybind.transfer_extract:key.keyboard.unknown
 key_quark.keybind.shift_lock:key.keyboard.unknown
@@ -226,15 +226,15 @@ key_treechop.key.toggle_chopping:key.keyboard.unknown
 key_treechop.key.cycle_sneak_behavior:key.keyboard.unknown
 key_treechop.key.open_settings_overlay:key.keyboard.unknown
 key_key.inventoryessentials.single_transfer:key.keyboard.unknown
-key_key.trashslot.toggle:key.keyboard.t
-key_key.trashslot.toggle_lock:key.keyboard.unknown
-key_key.trashslot.delete:key.keyboard.unknown
-key_key.trashslot.delete_all:key.keyboard.unknown
 key_key.inventoryessentials.screen_bulk_drop:key.keyboard.unknown
 key_key.inventoryessentials.sort_inventory:key.keyboard.unknown
 key_key.inventoryessentials.restock_container:key.keyboard.unknown
 key_key.inventoryessentials.restock_inventory:key.keyboard.unknown
 key_key.inventoryessentials.dump_to_container:key.keyboard.unknown
+key_key.trashslot.toggle:key.keyboard.t
+key_key.trashslot.toggle_lock:key.keyboard.unknown
+key_key.trashslot.delete:key.keyboard.unknown
+key_key.trashslot.delete_all:key.keyboard.unknown
 key_key.sophisticatedcore.sort:key.keyboard.unknown
 key_key.sophisticatedcore.transfer_to_storage:key.keyboard.unknown
 key_key.sophisticatedcore.transfer_to_inventory:key.keyboard.unknown
