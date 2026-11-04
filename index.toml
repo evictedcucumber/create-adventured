@@ -966,7 +966,7 @@ hash = "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166"
 
 [[files]]
 file = "configureddefaults/config/sodium-extra-options.json"
-hash = "be1bfe0389caf995e7785a8d7d8dc6085ca168e0dbaf9eb0eb80a0f0e6735e60"
+hash = "057e88b4e464e8c8a699a4ee0cc79569197b900202098b7c55364616f9d36c8e"
 
 [[files]]
 file = "configureddefaults/config/sodium-extra.properties"
