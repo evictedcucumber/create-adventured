@@ -1,7 +1,8 @@
 {
   description = "DevShell for Create Adventured Modpack";
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    my-nixpkgs.url = "github:evictedcucumber/nixpkgs";
+    nixpkgs.follows = "my-nixpkgs/nixpkgs";
     flake-utils.url = "github:numtide/flake-utils";
 
     packwiz = {
@@ -11,15 +12,17 @@
   };
   outputs = {
     nixpkgs,
+    my-nixpkgs,
     flake-utils,
     packwiz,
     ...
   }:
-    flake-utils.lib.eachSystem flake-utils.lib.allSystems (system: let
+    flake-utils.lib.eachSystem ["x86_64-linux"] (system: let
       pkgs = import nixpkgs {
         inherit system;
 
         config.allowUnfree = true;
+        overlays = [my-nixpkgs.overlays.default];
       };
       packwiz-pkg = packwiz.packages.${system}.default;
     in {
