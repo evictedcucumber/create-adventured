@@ -1,5 +1,5 @@
 name: Packwiz / mod management
-description: Add, update, remove or fix a mod entry, or an issue with the packwiz setup itself.
+description: Add, update, remove or fix a mod entry, or a problem with the packwiz setup.
 title: "[Packwiz]: "
 labels: ["Packwiz"]
 body:
@@ -19,7 +19,7 @@ body:
     id: side
     attributes:
       label: Side
-      description: Which side the mod (or change) applies to. Ignore for tooling changes.
+      description: Which side the mod applies to.
       options:
         - Client
         - Server

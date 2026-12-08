@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for taking the time to report a bug. Please search existing issues first to avoid duplicates.
+        Please search existing issues first to avoid duplicates.
   - type: dropdown
     id: side
     attributes:
@@ -26,7 +26,7 @@ body:
     attributes:
       label: Pack version
       description: The Create Adventured version you are running.
-      placeholder: "2.0.0"
+      placeholder: "1.0.0"
     validations:
       required: true
   - type: textarea
@@ -58,14 +58,13 @@ body:
     attributes:
       label: Logs / crash report
       description: |
-        Upload `latest.log` and any crash report, or paste a [mclo.gs](https://mclo.gs) link. Please do not paste large logs directly.
+        Upload `latest.log` and any crash report, or paste a [mclo.gs](https://mclo.gs) link. Do not paste large logs directly.
     validations:
       required: false
   - type: textarea
     id: environment
     attributes:
       label: Environment
-      description: Anything else relevant about your setup.
       placeholder: |
         - Launcher (Prism, CurseForge, ...):
         - OS:
@@ -78,6 +77,6 @@ body:
     id: extra
     attributes:
       label: Additional context
-      description: Screenshots, videos or anything else that helps.
+      description: Screenshots or videos.
     validations:
       required: false
