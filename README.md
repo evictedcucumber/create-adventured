@@ -1,6 +1,6 @@
 # Create Adventured
 
-A [Create](https://modrinth.com/project/LNytGWDc) inspired modpack with elements of adventuring, managed with [packwiz](https://github.com/evictedcucumber/packwiz) (the `evictedcucumber/packwiz` fork, not the upstream project).
+A [Create](https://modrinth.com/project/LNytGWDc) inspired modpack with elements of adventuring.
 
 ## Playing
 
@@ -9,15 +9,9 @@ Install the pack from [Modrinth](https://modrinth.com/modpack/create-adventured)
 - Full mod list with versions: [MODS.md](MODS.md)
 - Release history: [CHANGELOG.md](CHANGELOG.md)
 
-## Repository layout
+## Building
 
-| Path                      | Purpose                                         |
-| ------------------------- | ----------------------------------------------- |
-| `pack.toml`, `index.toml` | packwiz pack definition and file index          |
-| `mods/`                   | One `.pw.toml` per mod                          |
-| `configureddefaults/`     | Default configs applied via Configured Defaults |
-| `resourcepacks/`          | Bundled resource packs                          |
-| `docs/`                   | Documentation, including the Modrinth README    |
+Building needs the [`evictedcucumber/packwiz`](https://github.com/evictedcucumber/packwiz) fork, which the dev shell provides. Enter the shell (`nix develop` or `direnv allow`), then run `make modslist`, `make changelog`, or `make export_`.
 
 ## Contributing
 
