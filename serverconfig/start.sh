@@ -31,7 +31,7 @@ msg_error() {
 }
 
 if ! command -v java > /dev/null 2>&1; then
-    msg_error "Java is not installed, please installed java 21+ to run the server."
+    msg_error "Java is not installed, please install Java 21+ to run the server."
     exit 1
 fi
 
@@ -47,13 +47,13 @@ if [[ ! -f "${NEOFORGE_INSTALLER}" ]]; then
     if command -v curl > /dev/null 2>&1; then
         msg_info "curl: Downloading neoforge installer."
         if ! curl -o "${NEOFORGE_INSTALLER}" "${NEOFORGE_URL}" > /dev/null 2>&1; then
-            msg_error "wget: Failed to download neoforge instlaler"
+            msg_error "curl: Failed to download neoforge installer"
             exit 1
         fi
     elif command -v wget > /dev/null 2>&1; then
         msg_info "wget: Downloading neoforge installer."
         if ! wget -O "${NEOFORGE_INSTALLER}" "${NEOFORGE_URL}" > /dev/null 2>&1; then
-            msg_error "wget: Failed to download neoforge instlaler"
+            msg_error "wget: Failed to download neoforge installer"
             exit 1
         fi
     else
