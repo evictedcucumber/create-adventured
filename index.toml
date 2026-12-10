@@ -10,7 +10,7 @@ hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
 
 [[files]]
 file = "configureddefaults/config/DistantHorizons.toml"
-hash = "6aceffa87360713238f046e37988dfcf1ba0776b8a3669ea38d23a92a17effc1"
+hash = "9b79fb1ecf2ca8241785b88e1f018518c418c488b50be09928c1d80d75de3a37"
 
 [[files]]
 file = "configureddefaults/config/MouseTweaks.cfg"
@@ -69,206 +69,6 @@ file = "configureddefaults/config/asyncparticles/asyncparticles.json"
 hash = "f68efef2427314d3d1828c5ca5a46a3abe3b0ec7463e0cf5e817e2f35fa3f66c"
 
 [[files]]
-file = "configureddefaults/config/attributefix/artifacts/generic.attack_burning_duration.json"
-hash = "2b35471191429cb7b18be98f70f23a3ea36ddf0d984a5a3f6a492ce3b3a1dba5"
-
-[[files]]
-file = "configureddefaults/config/attributefix/artifacts/generic.drinking_speed.json"
-hash = "ea105c9bb954b8cc9e60749b9a304a1ff80fa0c80873099c569e94c6ea5d6c67"
-
-[[files]]
-file = "configureddefaults/config/attributefix/artifacts/generic.eating_speed.json"
-hash = "ea105c9bb954b8cc9e60749b9a304a1ff80fa0c80873099c569e94c6ea5d6c67"
-
-[[files]]
-file = "configureddefaults/config/attributefix/artifacts/generic.flatulence.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
-
-[[files]]
-file = "configureddefaults/config/attributefix/artifacts/generic.invincibility_ticks.json"
-hash = "f2b86540287515290388f49a96e00e5e9ae90abe7332b9beeb44870d0e30c206"
-
-[[files]]
-file = "configureddefaults/config/attributefix/artifacts/generic.mount_speed.json"
-hash = "c568f31255bb84ce497127463bdeaa91d597a4336320d84bf669e630ccf169ea"
-
-[[files]]
-file = "configureddefaults/config/attributefix/artifacts/generic.movement_speed_on_snow.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
-
-[[files]]
-file = "configureddefaults/config/attributefix/artifacts/generic.slip_resistance.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
-
-[[files]]
-file = "configureddefaults/config/attributefix/artifacts/generic.sprinting_speed.json"
-hash = "c568f31255bb84ce497127463bdeaa91d597a4336320d84bf669e630ccf169ea"
-
-[[files]]
-file = "configureddefaults/config/attributefix/artifacts/generic.sprinting_step_height.json"
-hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
-
-[[files]]
-file = "configureddefaults/config/attributefix/artifacts/player.entity_experience.json"
-hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
-
-[[files]]
-file = "configureddefaults/config/attributefix/artifacts/player.villager_reputation.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/air_drag_modifier.json"
-hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/bounciness.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/friction_modifier.json"
-hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.armor.json"
-hash = "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.armor_toughness.json"
-hash = "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.attack_damage.json"
-hash = "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.attack_knockback.json"
-hash = "b6aa33f20fbc7bb14c930dfcfd93591f37f2ccf12df0b6da9551f7a6fad1e439"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.attack_speed.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.burning_time.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.explosion_knockback_resistance.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.fall_damage_multiplier.json"
-hash = "6217856e9bb2355a468bbe03fe24bc97bae91f8deb54e9df42f8a4021cde99e6"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.flying_speed.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.follow_range.json"
-hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.gravity.json"
-hash = "84207d0866413a367d92222bd193912a418615f5eb9da342057bafec30173a79"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.jump_strength.json"
-hash = "220b18479d9b6497fc95e3b2ffcca5014d93eca33153fab8f343151c9a553bde"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.knockback_resistance.json"
-hash = "a103b8b62d3f94cc5e16f2157f16f737532a3a77e961d4d6023e60f4bc04b9aa"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.luck.json"
-hash = "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.max_absorption.json"
-hash = "43aa2701d17e26c045533a5b0500fa8c0639d4e62adcccd389ba3426378a80c0"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.max_health.json"
-hash = "9d0ae1c8fda340e80aac17df9999ec1e9c7396a2327f63a40ea8006991201305"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.movement_efficiency.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.movement_speed.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.oxygen_bonus.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.safe_fall_distance.json"
-hash = "6bce4756f23cedf273e963254625fa594a32208f99de05db1abd1e77ec671372"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.scale.json"
-hash = "0e28210686e7f216d46ba0fee2508c263c7c39e26fb6d8380404789d3185e73a"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.step_height.json"
-hash = "93b4adf5c49377098f3767e46dea7ab8228ad0edd2d0f59904ff9e12a429e8c0"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/generic.water_movement_efficiency.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/player.block_break_speed.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/player.block_interaction_range.json"
-hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/player.entity_interaction_range.json"
-hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/player.mining_efficiency.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/player.sneaking_speed.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/player.submerged_mining_speed.json"
-hash = "f874427dd6754eff702ef41fd35649493094ddd0c79e01623a2cc9ccfe8ce8d7"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/player.sweeping_damage_ratio.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/waypoint_receive_range.json"
-hash = "2d8ef79ff6cbf914b4080e290dafd2bcddd8f497cebc08502f657350035ae323"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/waypoint_transmit_range.json"
-hash = "2d8ef79ff6cbf914b4080e290dafd2bcddd8f497cebc08502f657350035ae323"
-
-[[files]]
-file = "configureddefaults/config/attributefix/minecraft/zombie.spawn_reinforcements.json"
-hash = "17ef1233e3020b53a3835793bc771c00114af5b167f57cb03506098dbc49e535"
-
-[[files]]
-file = "configureddefaults/config/attributefix/neoforge/nametag_distance.json"
-hash = "137e8a8052b2264bc1c881b91b97011e4c33726819f4c434753ad5480ee3d19f"
-
-[[files]]
-file = "configureddefaults/config/attributefix/neoforge/swim_speed.json"
-hash = "6b9b3d0281e3d07f12580d39983e2ac2eac90f30c739d743b84d55024c3651ed"
-
-[[files]]
 file = "configureddefaults/config/badoptimizations.txt"
 hash = "cae5ba66971b2f61e0b523c5aeb8b8d4fa806f0bea8a1709860e4fea94426ac9"
 
@@ -290,7 +90,7 @@ hash = "cf50ea697c9de95661e353fa7a9ae9ecf4056ef17f4f914bb32e07e8a90dd0f0"
 
 [[files]]
 file = "configureddefaults/config/carryon-common.toml"
-hash = "61413d3baf24cd7106e2be4c2f62b0ede74258051daf0ed2a157ad7b3a73d1aa"
+hash = "8b91edfe97ea54dc9dc9039999cbbb7b592d665d4bc42a3a23f824f8c9468ce9"
 
 [[files]]
 file = "configureddefaults/config/clavis.yaml"
@@ -545,22 +345,6 @@ file = "configureddefaults/config/exmi/enable_config.json"
 hash = "f28783b274567b84d2c96351636c4291a1235c3a76c1b6b97af2aae53830908d"
 
 [[files]]
-file = "configureddefaults/config/fancymenu/assets/custom_icon-16x16.png"
-hash = "9ed5ba2df27731599745238fe8825f7208cb911dda768c90952a911d1253c82b"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/assets/custom_icon-32x32.png"
-hash = "1c1d2cc8fd6cf6f53eea3402c96976e80b0c48c2d997739cac29b20b6683e435"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/assets/custom_icon.icns"
-hash = "6bfeb560df6e15b294af87e36f53d7f9f339dbb78630cee85cef1ba4dff68475"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/assets/custom_icon.png"
-hash = "b4bf8970a70293d2f5281fcc2a6dc21ca160cc36a97beff8d8ffd10de9c446b0"
-
-[[files]]
 file = "configureddefaults/config/fancymenu/assets/custom_minecraft_title.png"
 hash = "a4fc73fcafa467afcd220f2dd93ed8bb8589b23174ef41ff342b3e9751843030"
 
@@ -609,40 +393,8 @@ file = "configureddefaults/config/fancymenu/options.txt"
 hash = "8f710cf2524bb451c5d94c02fc54ffd63cac8457ebf1d67cda26490681f2ae5f"
 
 [[files]]
-file = "configureddefaults/config/fancymenu/ui_themes/cherry_blossom.json"
-hash = "993c16664fe2d1b9e8ad107bf1c19c1dbb244729c403ed058ca2e54616dc5452"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/ui_themes/cozy_campfire.json"
-hash = "1e7505231b9d99e6315845043ce810dfc7004ce1d8f5a4ceddb4ecb96c03ac50"
-
-[[files]]
 file = "configureddefaults/config/fancymenu/ui_themes/dark.json"
 hash = "01e2a3b5d250c0259a7f97f0d353785bfeab6d7ee2e147c16bb910f1d23e9498"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/ui_themes/dark_high_contrast.json"
-hash = "54316a2b309ddb472b9133f8ccb8694dce9b57be6ebcfb3c2e9d1bbfdade3f26"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/ui_themes/light.json"
-hash = "a05e95f7b62f338049fe0045d9a6a50060d3aba52d5ab83ac1ed6ff55cac1153"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/ui_themes/light_high_contrast.json"
-hash = "7c96ba2f2cb4d59d20eaf88960de7a9308ce8a3460c4e1757e07c42e174ea65a"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/ui_themes/pumpkin_soup.json"
-hash = "7c6a5d5b19e53ca2f88371c2e867f51339b045697aab29864df5877a6bba9311"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/ui_themes/purple_void.json"
-hash = "fa63577441fd576ebac90ecf06b7ded376cbf80ca5103d398bc9a73a25c6c2c0"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/ui_themes/spooky_season.json"
-hash = "cfa46554bbb027efe3c2184a073ee652000acac2500cd5136764f901355ec0cd"
 
 [[files]]
 file = "configureddefaults/config/farmersdelight-client.toml"
@@ -717,66 +469,6 @@ file = "configureddefaults/config/jei-server.toml"
 hash = "7630d4afb7bb2a11b7fb92705e77e0fcb9f1b3388d8412946fa2f2b98259dd4d"
 
 [[files]]
-file = "configureddefaults/config/jei/blacklist.json"
-hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
-
-[[files]]
-file = "configureddefaults/config/jei/client/default/jei-client.ini"
-hash = "7e410776dfa65503cac6eb55ecd89ddce4c2c2c1b862e6cf6e7649ca40b00cda"
-
-[[files]]
-file = "configureddefaults/config/jei/client/default/jei-colors.ini"
-hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
-
-[[files]]
-file = "configureddefaults/config/jei/client/default/jei-debug.ini"
-hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
-
-[[files]]
-file = "configureddefaults/config/jei/client/default/jei-mod-id-format.ini"
-hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
-
-[[files]]
-file = "configureddefaults/config/jei/client/jei-client.ini"
-hash = "7e410776dfa65503cac6eb55ecd89ddce4c2c2c1b862e6cf6e7649ca40b00cda"
-
-[[files]]
-file = "configureddefaults/config/jei/client/jei-colors.ini"
-hash = "c6d4ae48280627d04a7ae2b6d3db65e71d73670a72732f5aed9f4cfaac3837c7"
-
-[[files]]
-file = "configureddefaults/config/jei/client/jei-debug.ini"
-hash = "376cc883cac002d07792f209f7bc1915ea7fa8822effc67734f1589bab9bb806"
-
-[[files]]
-file = "configureddefaults/config/jei/client/jei-mod-id-format.ini"
-hash = "2e5119684366f75bc8a6df871381c6094a812cadd0d5ed0547405b5f1353f9e1"
-
-[[files]]
-file = "configureddefaults/config/jei/client/recipe-category-sort-order.ini"
-hash = "933a632790be7b66c1d202495efad6139e8f126117003281516d43a221eddf6d"
-
-[[files]]
-file = "configureddefaults/config/jei/jei-client.ini"
-hash = "3691319148dbb9c0f07e18682bdb911279d36e25708ad644db24fbd5cdd7c516"
-
-[[files]]
-file = "configureddefaults/config/jei/jei-colors.ini"
-hash = "755f199a3868224bdccb2a8ffd8f1a4eb2d96140757f444ba31f8d677a66034f"
-
-[[files]]
-file = "configureddefaults/config/jei/jei-debug.ini"
-hash = "8bb0722d480964720a1500654493b5be225c74f7ff3f94e8658e39db5ab098ad"
-
-[[files]]
-file = "configureddefaults/config/jei/jei-mod-id-format.ini"
-hash = "6a91c09d1cabc1980d90ab102a03ec58c0551213ab16a459b599d768b334d054"
-
-[[files]]
-file = "configureddefaults/config/jei/recipe-category-sort-order.ini"
-hash = "d64751110126c59cf12637cb69072f90405e82957e27f9297ed29bc9cc04032d"
-
-[[files]]
 file = "configureddefaults/config/krypton_fnp.yaml"
 hash = "7637131dbf6d97f0edca39274fa1afdf43260052c0b62649faf51283c5a1f0be"
 
@@ -786,7 +478,7 @@ hash = "83d1822bc582d0d92011dffc4d50100df0eb2c5d9f349f3a02423fafd04416da"
 
 [[files]]
 file = "configureddefaults/config/legacyfreecam-server.properties"
-hash = "0028fe4ae0240d59fc8b0ffd57834ed6055363f19a3b3e58cfb087cef9c8b9e0"
+hash = "95dbdeadca0ac2daadac7f4634e64da3e4b299d22208a7c203fb16b22e42b0a1"
 
 [[files]]
 file = "configureddefaults/config/legendarytooltips.toml"
@@ -802,7 +494,7 @@ hash = "fd865b43fb98266a3e8cb90ed6cdf2c18ed5f488e17f6844c051802cdc719e6c"
 
 [[files]]
 file = "configureddefaults/config/libjf_translate_v1.json5"
-hash = "ee06e87a5b40f4449f452c73c1cbe005101bd8361ef78dd0469371e7e168217f"
+hash = "171c99fada0cd90a5bb935c60289ec59231676a345f7d214f8e3d89db1c5b0f2"
 
 [[files]]
 file = "configureddefaults/config/libjf_web_v1.json5"
@@ -839,10 +531,6 @@ hash = "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7"
 [[files]]
 file = "configureddefaults/config/modernfix-mixins.properties"
 hash = "e4a3e565a845dc3d805371f955453697b386c8bb13215b05e29cbe48592700c4"
-
-[[files]]
-file = "configureddefaults/config/moonlight-client-1.toml.bak"
-hash = "dce19661acd04241ac6d04fd2baa02c5a59cf1672c52ec07cfeeccd9a4e7ea62"
 
 [[files]]
 file = "configureddefaults/config/moonlight-client.toml"
@@ -906,7 +594,7 @@ hash = "f7892742494899f3d7169cbefd1969c7030f1555bfc277e0a0a8fc6b9160b053"
 
 [[files]]
 file = "configureddefaults/config/quark-common.toml"
-hash = "29b36e9f006317524978f8429dc000667b3d5e98b287cac0dad5bb37eb9aead1"
+hash = "cefcb5f338d6fca3d5aba6645032b47efb1e2c07bb5c5357dee96689e393f4f2"
 
 [[files]]
 file = "configureddefaults/config/railways-client.toml"
@@ -1070,7 +758,7 @@ hash = "ffc1a7e9ff53a47a30ab571c536c78c77ad3899ebb81fe3bb736e1198c2027b8"
 
 [[files]]
 file = "configureddefaults/config/treechop-common.toml"
-hash = "1ab671e18fba6c422ea0e103914e0d912b25ea4e13341c3d88e292bb5d459498"
+hash = "0bf3f9fa0c29a661ebb3a65c96e17a4f909b35d1f325a524841f57c8ef1273bb"
 
 [[files]]
 file = "configureddefaults/config/trender.json"
@@ -1146,7 +834,7 @@ hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 
 [[files]]
 file = "configureddefaults/config/xaero/minimap/client.cfg"
-hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
+hash = "80c77d2c2882d29b5ae19be7588b19fd6e9ef6ef1a9b66feda121bde76943263"
 
 [[files]]
 file = "configureddefaults/config/xaero/minimap/common.cfg"
@@ -1174,7 +862,7 @@ hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
 
 [[files]]
 file = "configureddefaults/config/xaero/world-map/client.cfg"
-hash = "d0f079a8df083f6f60a0e0c1316a25fc841755a91bdcb2f86c66ead8e7d4d13d"
+hash = "33bcf15d5706daf090323b03c16e357c44bdb8e5f29a2f65ef839316b6e94c5f"
 
 [[files]]
 file = "configureddefaults/config/xaero/world-map/common.cfg"
@@ -1206,7 +894,7 @@ hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
 
 [[files]]
 file = "configureddefaults/options.txt"
-hash = "21ac568c8d2ebaadd5519cd3fb11d36e7df8dfe350275a81afe0feb49b9a9b26"
+hash = "d1b47660897d3ff8ce765234bb06c252e253de42891a33eee4071e477206a343"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
@@ -1489,7 +1177,7 @@ hash = "4e05abc3d5b8b9415e80d563861c99a6935df5f85de54f9e8226ea3cd47c0c9b"
 metafile = true
 
 [[files]]
-file = "mods/create-transmission!.pw.toml"
+file = "mods/create-transmission.pw.toml"
 hash = "b807d3af5261c96899513ee3e55fb58dbca46e8e05c4dff30206b09c1a62810c"
 metafile = true
 
@@ -2060,17 +1748,17 @@ metafile = true
 
 [[files]]
 file = "mods/xaero-train-map.pw.toml"
-hash = "9fd3ed73ae41e933909388383c785fd7d652ddf19bdc548b7918f17ebe2ad935"
+hash = "3320e7340293a632c92c66a1bda038baa64683a977dffaa7426c580795e466f9"
 metafile = true
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
-hash = "39faec0d9afe167886bb89361cfa1bd5d52cc91b0aca4dd5f5aed6e2565507d6"
+hash = "bd64c0c65286566515749292536eb1fd1b93c933fffdeb68c1c7a4c3179a0600"
 metafile = true
 
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
-hash = "8339ae381a6285bd5d10b31df934285d02aaf8cb36244cf67328c6760a392cde"
+hash = "bbde6d6617b38f75614e0767c9e871204df94c59c7052dc4c5ed15d1b1200b53"
 metafile = true
 
 [[files]]
