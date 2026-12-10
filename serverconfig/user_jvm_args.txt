@@ -1,1 +1,1 @@
--Xmx4G -XX:+UseZGC
+-Xms6G -Xmx6G
