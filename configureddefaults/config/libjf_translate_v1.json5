@@ -1,5 +1,5 @@
 {
     // Valid: [Google, LibreTranslate, Noop]
-    translationService: "Google",
+    translationService: "Noop",
     libreTranslateHost: null
 }
