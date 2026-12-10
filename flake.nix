@@ -8,6 +8,7 @@
     packwiz = {
       url = "github:evictedcucumber/packwiz";
       inputs.nixpkgs.follows = "nixpkgs";
+      inputs.my-nixpkgs.follows = "my-nixpkgs";
     };
   };
   outputs = {
@@ -30,6 +31,7 @@
         name = "create-adventured";
         packages = [
           packwiz-pkg
+          pkgs.lefthook
         ];
       };
     });
