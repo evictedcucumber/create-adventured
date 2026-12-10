@@ -34,8 +34,8 @@ body:
     id: file
     attributes:
       label: Config file and key
-      description: Path relative to the instance and the key(s) involved.
-      placeholder: "config/example-common.toml → some.key"
+      description: Path under `configureddefaults/config/` and the key(s) involved.
+      placeholder: "configureddefaults/config/example-common.toml → some.key"
     validations:
       required: true
   - type: textarea

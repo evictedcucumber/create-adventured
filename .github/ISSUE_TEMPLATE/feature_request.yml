@@ -14,7 +14,7 @@ body:
       description: |
         - **Client**: client-only addition (visuals, UI, sounds, etc.)
         - **Server**: server-only addition
-        - **Singleplayer**: needs to be on both client and server
+        - **Singleplayer**: affects a singleplayer world (client and integrated server)
       options:
         - Client
         - Server
