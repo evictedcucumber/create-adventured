@@ -4,3 +4,18 @@ pre-commit:
     lefthook-validate:
       glob: lefthook.yml
       run: lefthook validate
+    packwiz-refresh:
+      glob:
+        - pack.toml
+        - mods/**
+        - resourcepacks/**
+        - configureddefaults/**
+      run: packwiz refresh && git add index.toml pack.toml
+    neoforge-version:
+      glob:
+        - pack.toml
+        - serverconfig/start.sh
+      run: |
+        pack=$(sed -n 's/^neoforge = "\(.*\)"/\1/p' pack.toml)
+        server=$(sed -n 's/^NEOFORGE_VERSION="\(.*\)"/\1/p' serverconfig/start.sh)
+        [ -n "$pack" ] && [ "$pack" = "$server" ] || { echo "NeoForge mismatch: pack.toml=$pack, serverconfig/start.sh=$server" >&2; exit 1; }
