@@ -2,3 +2,7 @@
 *.zip
 .direnv
 .claude
+*.bak
+serverconfig/eula.txt
+serverconfig/installer.log
+serverconfig/neoforge-*-installer.jar
