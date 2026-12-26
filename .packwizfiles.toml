@@ -4,7 +4,7 @@ dev = [
   ".github/ISSUE_TEMPLATE",
   "flake.lock",
   "flake.nix",
+  "justfile",
   "lefthook.yml",
-  "Makefile",
 ]
 docs = ["docs"]
