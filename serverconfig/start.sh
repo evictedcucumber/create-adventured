@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
+# Starts the server, installing NeoForge on the first run.
+# Needs Java 21+, curl or wget, and sha256sum or shasum.
 
 set -euo pipefail
 cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
 
 RED="\033[31m"
-GREEN="\033[32m"
 BLUE="\033[34m"
 RESET="\033[0m"
 
@@ -12,11 +13,6 @@ __msg_print() {
     printf '%b[%s] %s%b\n' "$1" "$2" "$3" "$RESET"
 }
 
-msg_debug() {
-    if [[ -n "${DEBUG:-}" ]]; then
-        __msg_print "$GREEN" "DEBUG" "$1"
-    fi
-}
 msg_info() {
     __msg_print "$BLUE" "INFO" "$1"
 }
@@ -47,9 +43,6 @@ NEOFORGE_INSTALLER_SHA256="6e9da1f350ab34b303ebdec2d446389bd176632d84b61f7ba52eb
 NEOFORGE_INSTALLER="neoforge-${NEOFORGE_VERSION}-installer.jar"
 NEOFORGE_URL="https://maven.neoforged.net/releases/net/neoforged/neoforge/${NEOFORGE_VERSION}/${NEOFORGE_INSTALLER}"
 NEOFORGE_ARGS="libraries/net/neoforged/neoforge/${NEOFORGE_VERSION}/unix_args.txt"
-
-msg_debug "NEOFORGE_INSTALLER=${NEOFORGE_INSTALLER}"
-msg_debug "NEOFORGE_URL=${NEOFORGE_URL}"
 
 sha256_of() {
     if command -v sha256sum > /dev/null 2>&1; then
