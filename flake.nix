@@ -21,8 +21,6 @@
     flake-utils.lib.eachSystem ["x86_64-linux"] (system: let
       pkgs = import nixpkgs {
         inherit system;
-
-        config.allowUnfree = true;
         overlays = [my-nixpkgs.overlays.default];
       };
       packwiz-pkg = packwiz.packages.${system}.default;
@@ -31,8 +29,12 @@
         name = "create-adventured";
         packages = [
           packwiz-pkg
+          pkgs.jdk21_headless
+          pkgs.just
           pkgs.lefthook
+          pkgs.shellcheck
         ];
+        shellHook = "lefthook install >/dev/null";
       };
     });
 }
