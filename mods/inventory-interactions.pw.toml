@@ -1,27 +1,27 @@
 name = "Inventory Interactions"
-filename = "InventoryInteractions-2.2.0+1.21.1+neoforge.jar"
-version = "2.2.0+1.21.1+neoforge"
+filename = "InventoryInteractions-2.4.0+1.21.1+neoforge.jar"
+version = "2.4.0+1.21.1+neoforge"
 side = "client"
 config-files = ["config/inventory_interactions.json5"]
 
 [download]
-url = "https://cdn.modrinth.com/data/FCzmUKBr/versions/U3SO7tDA/InventoryInteractions-2.2.0%2B1.21.1%2Bneoforge.jar"
+url = "https://cdn.modrinth.com/data/FCzmUKBr/versions/St0pST3C/InventoryInteractions-2.4.0%2B1.21.1%2Bneoforge.jar"
 hash-format = "sha512"
-hash = "c57af04e2d2ebc43ae4ced71f74f2c6ea3fe837118ff8327a2cc0a0beb8cdd3ba833db6c2f3d62b8ad0e7c2c7fe1cbec4702a7ae96792cf6a21f0b3e94a4899a"
+hash = "6536e5327e9e61df17d69d0edac9ac7f52dfa20965597f80a579d3e95bc384e664ce08da5e6c262cd1108fbc01199744055259fe6cb5880436e7c6e57d8d447d"
 
 [update]
 [update.modrinth]
 mod-id = "FCzmUKBr"
-version = "U3SO7tDA"
+version = "St0pST3C"
 
 [[dependencies]]
 id = "XYnKrsxH"
 type = "required"
 
 [[dependencies]]
-id = "1eAoo2KR"
-type = "optional"
-
-[[dependencies]]
 id = "ffLDUGbm"
 type = "required"
+
+[[dependencies]]
+id = "1eAoo2KR"
+type = "optional"

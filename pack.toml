@@ -6,11 +6,11 @@ pack-format = "evictedcucumber-packwiz:1.0.0"
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "978dd58ebca1211dd17fc2d55a379d829a18abb37338115cef0c85367d6c070f"
+hash = "71615ebe58aead699a97f48ffa0606ab2cae40544c50b5d19173136bba01c666"
 
 [versions]
 minecraft = "1.21.1"
-neoforge = "21.1.265"
+neoforge = "21.1.268"
 
 [config-files]
 neoforge = ["config/fml.toml", "config/neoforge-client.toml", "config/neoforge-common.toml", "config/neoforge-server.toml"]

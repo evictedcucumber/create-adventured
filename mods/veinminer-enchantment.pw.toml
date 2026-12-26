@@ -1,18 +1,18 @@
 name = "VeinMiner Enchantment"
-filename = "veinminer-enchant-2.11.2+1.21.1.jar"
-version = "2.11.2"
+filename = "veinminer-enchant-2.14.1+1.21.1.jar"
+version = "2.14.1"
 side = "both"
 config-files = ["config/Veinminer/"]
 
 [download]
-url = "https://cdn.modrinth.com/data/4sP0LXxp/versions/ybkUAVuf/veinminer-enchant-2.11.2%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/4sP0LXxp/versions/NuOf2gZd/veinminer-enchant-2.14.1%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "9ad4d972b23a2ca48e2c2e58b1f794fd3d42b98cc8ff3416a78ecb0741e82379456a5b7ceae6a912f6292c71ea20e11fedc0f0e2c2e2570ce2d3e0eacd189afb"
+hash = "586d318e712a70339cd95618b4fd4ad1941dcfee15b28adbcc9fd8e9fc78758e590c886e07a60b6f97c892b5e3645fb9ff8d03f4d799042db95c28b15e8958e1"
 
 [update]
 [update.modrinth]
 mod-id = "4sP0LXxp"
-version = "ybkUAVuf"
+version = "NuOf2gZd"
 
 [[dependencies]]
 id = "OhduvhIc"

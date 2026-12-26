@@ -1,34 +1,18 @@
 name = "Sophisticated Backpacks"
-filename = "sophisticatedbackpacks-1.21.1-3.26.20.2244.jar"
-version = "1.21.1-3.26.20.2244"
+filename = "sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
+version = "1.21.1-3.26.27.2292"
 side = "both"
 config-files = ["config/sophisticatedbackpacks-common.toml", "config/sophisticatedbackpacks-server.toml"]
 
 [download]
-url = "https://cdn.modrinth.com/data/TyCTlI4b/versions/DY0e8WVr/sophisticatedbackpacks-1.21.1-3.26.20.2244.jar"
+url = "https://cdn.modrinth.com/data/TyCTlI4b/versions/vhkbiwCN/sophisticatedbackpacks-1.21.1-3.26.27.2292.jar"
 hash-format = "sha512"
-hash = "b54a2afd4091ddcc5d0104502936dd0f9124a66bf60053a53c8675d7e75f844257b427e3eeb4e5b53fd1a0ec911add1e96506f279d36bf5074420fd586c800eb"
+hash = "cfeccf7af77b0fa6143d7f6371e22f4eb0901d5b05e774bc59e31ffc2ab2463e392d685ee7d3b857bd546916f51b7a065152b4bb1c7420d8ec1a9935e7cc0afc"
 
 [update]
 [update.modrinth]
 mod-id = "TyCTlI4b"
-version = "DY0e8WVr"
-
-[[dependencies]]
-id = "b1fMg6sH"
-type = "optional"
-
-[[dependencies]]
-id = "WRaRZdTd"
-type = "optional"
-
-[[dependencies]]
-id = "DMu0oBKf"
-type = "optional"
-
-[[dependencies]]
-id = "vRYk0bv7"
-type = "optional"
+version = "vhkbiwCN"
 
 [[dependencies]]
 id = "u6dRKJwZ"
@@ -39,9 +23,25 @@ id = "nmoqTijg"
 type = "required"
 
 [[dependencies]]
-id = "vvuO3ImH"
+id = "WRaRZdTd"
+type = "optional"
+
+[[dependencies]]
+id = "DMu0oBKf"
 type = "optional"
 
 [[dependencies]]
 id = "BAscRYKm"
+type = "optional"
+
+[[dependencies]]
+id = "vRYk0bv7"
+type = "optional"
+
+[[dependencies]]
+id = "vvuO3ImH"
+type = "optional"
+
+[[dependencies]]
+id = "b1fMg6sH"
 type = "optional"

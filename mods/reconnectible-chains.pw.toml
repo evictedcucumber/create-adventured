@@ -1,21 +1,18 @@
 name = "Reconnectible Chains"
-filename = "connectiblechains-2.4.4+1.21.1-neoforge.jar"
-version = "2.4.4+1.21.1-neoforge"
+filename = "connectiblechains-3.0.0+1.21.1-neoforge.jar"
+version = "3.0.0+1.21.1-neoforge"
 side = "both"
-config-files = [
-  "config/connectiblechains.json",
-  "config/connectiblechains.toml",
-]
+config-files = ["config/connectiblechains.json", "config/connectiblechains.toml"]
 
 [download]
-url = "https://cdn.modrinth.com/data/5pzBXDS3/versions/e4yVoAvP/connectiblechains-2.4.4%2B1.21.1-neoforge.jar"
+url = "https://cdn.modrinth.com/data/5pzBXDS3/versions/KoqllXiZ/connectiblechains-3.0.0%2B1.21.1-neoforge.jar"
 hash-format = "sha512"
-hash = "c09a3a354a26ce0dc511c2364332975222fae8515101f524de5e724f3a191eb75ffb4f381b8c78907f885d7a7e86f1ce7b883d56921fb5f31709466446efe00a"
+hash = "dd181cfb4542781579f3e648f9b711e72ac37a979912ce340186882124dee1abd4daba5834ebb2e357f4f37268be13fc1ad8628d9948e3a61c2667c62e28949a"
 
 [update]
 [update.modrinth]
 mod-id = "5pzBXDS3"
-version = "e4yVoAvP"
+version = "KoqllXiZ"
 
 [[dependencies]]
 id = "1eAoo2KR"

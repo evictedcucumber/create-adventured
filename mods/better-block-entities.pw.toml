@@ -1,18 +1,18 @@
 name = "Better Block Entities"
-filename = "bbe-neoforge-1.3.4+mc1.21.1.jar"
-version = "1.3.4+mc1.21.1"
+filename = "bbe-neoforge-1.3.5+mc1.21.1.jar"
+version = "1.3.5+mc1.21.1"
 side = "client"
 config-files = ["config/BBEConfig.json"]
 
 [download]
-url = "https://cdn.modrinth.com/data/ONZm0H7Y/versions/JgYqDEaQ/bbe-neoforge-1.3.4%2Bmc1.21.1.jar"
+url = "https://cdn.modrinth.com/data/ONZm0H7Y/versions/5hkRUsQV/bbe-neoforge-1.3.5%2Bmc1.21.1.jar"
 hash-format = "sha512"
-hash = "90ba1d14b7040342dce0d56f57ecfde92777837c31ac30124a05f80d8cba7442be823540e92dca49b16143bf6cd928dd53594f964155da9066dd46ed5c9710a1"
+hash = "07365c3dbb2b6baa288973b1b6d12d0222c97680f95f1fba2a722fcd8231f38bb0c6b16ee1cc540fc2311e38406c122fe9f6ad28eea1fc35da2b229158466063"
 
 [update]
 [update.modrinth]
 mod-id = "ONZm0H7Y"
-version = "JgYqDEaQ"
+version = "5hkRUsQV"
 
 [[dependencies]]
 id = "AANobbMI"

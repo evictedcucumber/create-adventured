@@ -1,19 +1,19 @@
 name = "AsyncParticles"
-filename = "AsyncParticles-21.1.4.10+1.21.1.jar"
-version = "21.1.4.10"
+filename = "AsyncParticles-21.1.4.14+1.21.1.jar"
+version = "21.1.4.14"
 side = "client"
 config-files = ["config/asyncparticles/asyncparticles.json"]
 
 [download]
-url = "https://cdn.modrinth.com/data/c3onkd5k/versions/qLpoOaqY/AsyncParticles-21.1.4.10%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/c3onkd5k/versions/3Svh1w9H/AsyncParticles-21.1.4.14%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "0b07cdbf6cf88c75e8c5fdedcf5d754579ec37e59294f22a45437cfa02b47e5af621827b3e001135b1f45765c80fb40582944788d63a9a06d2097baf23c9fafe"
+hash = "274ea3f28c88babba2819df99581c8980d3409f1abdbb8fa1d64c23172c54dfb8b390fe941e84d0d399ccd782aa440e0a36998eb48427cfeee2cba208187b89b"
 
 [update]
 [update.modrinth]
 mod-id = "c3onkd5k"
 release-type = "beta"
-version = "qLpoOaqY"
+version = "3Svh1w9H"
 
 [[dependencies]]
 id = "9s6osm5g"

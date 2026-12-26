@@ -1,18 +1,18 @@
 name = "VeinMiner"
-filename = "veinminer-neoforge-2.11.2+1.21.1.jar"
-version = "2.11.2"
+filename = "veinminer-neoforge-2.14.1+1.21.1.jar"
+version = "2.14.1"
 side = "both"
 config-files = ["config/Veinminer/"]
 
 [download]
-url = "https://cdn.modrinth.com/data/OhduvhIc/versions/syKekkIm/veinminer-neoforge-2.11.2%2B1.21.1.jar"
+url = "https://cdn.modrinth.com/data/OhduvhIc/versions/hVrwHlYt/veinminer-neoforge-2.14.1%2B1.21.1.jar"
 hash-format = "sha512"
-hash = "195fdfe9f1358e85218e770c953223825d102f54b5f607857b8893959cd2164a04c921987611a7933592ba89a83aa2bd8f3cec0b1fcf7d87a20b168f88b2cc05"
+hash = "3445f4c95441f2e56384176c93a7c0a84fcbfd1b1f0f412ef41581adcb00db1669db37790c7a9fe64f80e25b532a20cc551dc1e1c72f74b7c0e659215a341c73"
 
 [update]
 [update.modrinth]
 mod-id = "OhduvhIc"
-version = "syKekkIm"
+version = "hVrwHlYt"
 
 [[dependencies]]
 id = "dxa0Bm8m"

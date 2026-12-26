@@ -1,18 +1,18 @@
 name = "Particle Effects"
-filename = "ParticleEffects-1.6.0+1.21.1+neoforge.jar"
-version = "1.6.0+1.21.1+neoforge"
+filename = "ParticleEffects-2.0.1+1.21.1+neoforge.jar"
+version = "2.0.1+1.21.1+neoforge"
 side = "client"
 config-files = ["config/particle_effects.json5"]
 
 [download]
-url = "https://cdn.modrinth.com/data/PLAGcSFJ/versions/HVllSdtX/ParticleEffects-1.6.0%2B1.21.1%2Bneoforge.jar"
+url = "https://cdn.modrinth.com/data/PLAGcSFJ/versions/d4gnhlYh/ParticleEffects-2.0.1%2B1.21.1%2Bneoforge.jar"
 hash-format = "sha512"
-hash = "f6076746fde55d438787d421e1276ecb4fa2117bfc8b5c29b3166f92baa8a23374b1e860f18a7fa9c3f385eb3db4d84260f42daf0efaaf5b8047e790481c5a00"
+hash = "840910fe5f32116cf976c5e48a12d67faf2ffa5abdb02d3a5614d2a0176592c90da4c22d5ae7e13e68af7b4f3369ff2c52b6bb8c439c562be7ecff369f5e9a6d"
 
 [update]
 [update.modrinth]
 mod-id = "PLAGcSFJ"
-version = "HVllSdtX"
+version = "d4gnhlYh"
 
 [[dependencies]]
 id = "1eAoo2KR"

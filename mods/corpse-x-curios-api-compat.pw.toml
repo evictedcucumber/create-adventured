@@ -1,19 +1,27 @@
 name = "Corpse x Curios API Compat"
-filename = "corpsecurioscompat-1.21.1-NeoForge-3.1.3.jar"
-version = "3.1.3"
+filename = "corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar"
+version = "4.2.1"
 side = "both"
 config-files = ["config/corpsecurioscompat-common.toml"]
 
 [download]
-url = "https://cdn.modrinth.com/data/pJGcKPh1/versions/zrZBuGfY/corpsecurioscompat-1.21.1-NeoForge-3.1.3.jar"
+url = "https://cdn.modrinth.com/data/pJGcKPh1/versions/hTWoiitP/corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar"
 hash-format = "sha512"
-hash = "a0d63bf5b37b6315e078513fe67c8297ab36e451b7ef57e73ea16d9879c3aa09d45f7052905c481fc298003df656ead65e3e1349174901983bc66e088d158c16"
+hash = "4f6d25bc63d3881ef77ee2adc0d5e776c85707be301b41e7a41c324389e4c9f2ccde144f5904617d2bb072016d63cc2633e0781a1b0607d6f2a6062fb7e3e848"
 
 [update]
 [update.modrinth]
 mod-id = "pJGcKPh1"
-version = "zrZBuGfY"
+version = "hTWoiitP"
+
+[[dependencies]]
+id = "vvuO3ImH"
+type = "required"
 
 [[dependencies]]
 id = "OfKzpbRU"
+type = "required"
+
+[[dependencies]]
+id = "WrpuIfhw"
 type = "required"

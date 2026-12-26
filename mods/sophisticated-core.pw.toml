@@ -1,16 +1,16 @@
 name = "Sophisticated Core"
-filename = "sophisticatedcore-1.21.1-1.5.28.2458.jar"
-version = "1.21.1-1.5.28.2458"
+filename = "sophisticatedcore-1.21.1-1.5.53.2551.jar"
+version = "1.21.1-1.5.53.2551"
 side = "both"
 added-as-dependency = true
 config-files = ["config/sophisticatedcore-client.toml", "config/sophisticatedcore-common.toml"]
 
 [download]
-url = "https://cdn.modrinth.com/data/nmoqTijg/versions/fp75rxsS/sophisticatedcore-1.21.1-1.5.28.2458.jar"
+url = "https://cdn.modrinth.com/data/nmoqTijg/versions/xmJLvIo8/sophisticatedcore-1.21.1-1.5.53.2551.jar"
 hash-format = "sha512"
-hash = "5f473fc809a0b4fe8cebb67b770055da9a1a8c8578ece784367da58c1f8b5c3c4c703b022e1eb45348de007ddfa433e52a2304e883a5b98b58bc98ef3686283e"
+hash = "5c7d4e16c30b7e84c982127beb633d155bfa17c28ff3e7c594a4b5dcc8583c27120bb3a511a2ddc9c93296b365244f55831efeac92342c8da811d1148948cdff"
 
 [update]
 [update.modrinth]
 mod-id = "nmoqTijg"
-version = "fp75rxsS"
+version = "xmJLvIo8"

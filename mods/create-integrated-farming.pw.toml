@@ -1,18 +1,18 @@
 name = "Create: Integrated Farming"
-filename = "create-integrated-farming-1.4.3.jar"
-version = "1.4.3"
+filename = "create-integrated-farming-1.4.5b.jar"
+version = "1.4.5b"
 side = "both"
 config-files = ["config/create_integrated_farming-server.toml"]
 
 [download]
-url = "https://cdn.modrinth.com/data/9k1pAsfR/versions/EWfVwbHy/create-integrated-farming-1.4.3.jar"
+url = "https://cdn.modrinth.com/data/9k1pAsfR/versions/BQ8Z8vDJ/create-integrated-farming-1.4.5b.jar"
 hash-format = "sha512"
-hash = "a768425f3377dadacec42890e0ffd4b1f4672d987b2c8938fb25b0a5a7424b44d0f32669d69889d76d4f7f54881784b00b25444c70d3f7359c07642e8ee73825"
+hash = "6e71cbe8e5aec5a91cff7417786f32fc709b4db67330cf309f33d3c187f040ef30e9bc3440b52a23e356198623d21ea73e373e3264b548dd55bfd632b6830bee"
 
 [update]
 [update.modrinth]
 mod-id = "9k1pAsfR"
-version = "EWfVwbHy"
+version = "BQ8Z8vDJ"
 
 [[dependencies]]
 id = "dzb1a5WV"

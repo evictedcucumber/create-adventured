@@ -42,8 +42,8 @@ if [[ -z "${java_major}" ]] || ((java_major < 21)); then
     exit 1
 fi
 
-NEOFORGE_VERSION="21.1.265"
-NEOFORGE_INSTALLER_SHA256="a547ccc30a80a675d1c61d04b55d10c45c39a86971e09731482c50a24399d1a2"
+NEOFORGE_VERSION="21.1.268"
+NEOFORGE_INSTALLER_SHA256="6e9da1f350ab34b303ebdec2d446389bd176632d84b61f7ba52eb5a80086c8ff"
 NEOFORGE_INSTALLER="neoforge-${NEOFORGE_VERSION}-installer.jar"
 NEOFORGE_URL="https://maven.neoforged.net/releases/net/neoforged/neoforge/${NEOFORGE_VERSION}/${NEOFORGE_INSTALLER}"
 NEOFORGE_ARGS="libraries/net/neoforged/neoforge/${NEOFORGE_VERSION}/unix_args.txt"
