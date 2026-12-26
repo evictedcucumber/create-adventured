@@ -3,7 +3,7 @@ filename = "jei-1.21.1-neoforge-19.76.1.484.jar"
 version = "19.76.1.484"
 side = "both"
 added-as-dependency = true
-config-files = ["config/jei/", "config/jei-server.toml"]
+config-files = ["config/jei-server.toml"]
 
 [download]
 url = "https://cdn.modrinth.com/data/u6dRKJwZ/versions/Eynzc0hl/jei-1.21.1-neoforge-19.76.1.484.jar"

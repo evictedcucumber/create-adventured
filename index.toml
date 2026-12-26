@@ -978,7 +978,7 @@ metafile = true
 
 [[files]]
 file = "mods/attributefix.pw.toml"
-hash = "903ab1130488d2bafc5308c0be96a26e66eb1c30da51d1ef4135035ba7701b9c"
+hash = "67e7c877a72a25bd07ecca263cd5093d6bec1ea942bc89f1f0aa8f770cfbbb1e"
 metafile = true
 
 [[files]]
@@ -1383,7 +1383,7 @@ metafile = true
 
 [[files]]
 file = "mods/jei.pw.toml"
-hash = "a8b47c4019771b23d69396451e90c33dfceb4eee0a0ad4c5a192c8b3e7b362be"
+hash = "c3796717157a9d336f3851dd4c5cf71c9c86b9881d922fe16d3e3fbc1c62ea92"
 metafile = true
 
 [[files]]
@@ -1468,7 +1468,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "ad4cb5ac2ef38dc8097b2eac9885a163298eef8c5038633fd7580cbb130a9b96"
+hash = "7107c6fb0ac4c7feb1ae1b578c3f24d6fd20c0f256da4b68d036a8b0a5ea685a"
 metafile = true
 
 [[files]]
