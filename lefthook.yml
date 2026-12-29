@@ -13,15 +13,29 @@ pre-commit:
         - mods/**
         - resourcepacks/**
         - configureddefaults/**
-      run: packwiz refresh && git add index.toml pack.toml
+      # Hash the staged files, so unstaged edits stay out of the committed index
+      run: |
+        set -e
+        packwiz refresh
+        tmp=$(mktemp -d)
+        trap 'rm -rf -- "$tmp"' EXIT
+        git checkout-index --all --prefix="$tmp/"
+        (cd "$tmp" && packwiz refresh)
+        for f in index.toml pack.toml; do
+          blob=$(git hash-object -w "$tmp/$f")
+          git update-index --cacheinfo "100644,$blob,$f"
+        done
     neoforge-version:
       glob:
         - pack.toml
         - serverconfig/start.sh
+        - serverconfig/start.ps1
       run: |
         pack=$(sed -n 's/^neoforge = "\(.*\)"/\1/p' pack.toml)
         server=$(sed -n 's/^NEOFORGE_VERSION="\(.*\)"/\1/p' serverconfig/start.sh)
-        [ -n "$pack" ] && [ "$pack" = "$server" ] || { echo "NeoForge mismatch: pack.toml=$pack, serverconfig/start.sh=$server" >&2; exit 1; }
+        windows=$(sed -n "s/^\$NeoForgeVersion = '\(.*\)'/\1/p" serverconfig/start.ps1)
+        [ -n "$pack" ] && [ "$pack" = "$server" ] && [ "$pack" = "$windows" ] ||
+          { echo "NeoForge mismatch: pack.toml=$pack, serverconfig/start.sh=$server, serverconfig/start.ps1=$windows" >&2; exit 1; }
 pre-push:
   commands:
     packwiz-validate:
