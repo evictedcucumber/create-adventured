@@ -586,7 +586,7 @@ hash = "f7892742494899f3d7169cbefd1969c7030f1555bfc277e0a0a8fc6b9160b053"
 
 [[files]]
 file = "configureddefaults/config/quark-common.toml"
-hash = "cefcb5f338d6fca3d5aba6645032b47efb1e2c07bb5c5357dee96689e393f4f2"
+hash = "c85778eeb4c04d32aefd406c59f4fe274d724c854c3e215ac15c81ac5ae53ad3"
 
 [[files]]
 file = "configureddefaults/config/railways-client.toml"
@@ -666,7 +666,7 @@ hash = "390cb983090cdc5ba9013c0551fcde8ecf579040f970e33de5ecfc500841cb7f"
 
 [[files]]
 file = "configureddefaults/config/sophisticatedbackpacks-server.toml"
-hash = "74d7a0e2576ae5ed1077ec26a507509b5e97720fe8959a5cb55b18346e81156c"
+hash = "af42434b0322e9c3ecd294ad13102d7a24e0991f14cd313eafe5c18063cb9c37"
 
 [[files]]
 file = "configureddefaults/config/sophisticatedcore-client.toml"
@@ -714,7 +714,7 @@ hash = "6e00741488f92ab408d20c241a61c51ff18abfde230a4fa74416471d3dce6ac4"
 
 [[files]]
 file = "configureddefaults/config/supplementaries-common.toml"
-hash = "df8a87e46aa2bc79fb27a2d63b428a85f969c0c497c811291fa2e6b547f7ebc2"
+hash = "7bac07180567e56de28a12d8c104a09b50500ec281468dac5a41d2f268a2562f"
 
 [[files]]
 file = "configureddefaults/config/torchmaster.toml"
@@ -770,7 +770,7 @@ hash = "57884b81ab880f91edf1be6d95e69e9b841ef4ebcdb691611e1c11368fc410af"
 
 [[files]]
 file = "configureddefaults/config/vanillabackport-common.toml"
-hash = "b8dfa4b94428c0a3d33594242ddee2115e8d27e72c74e7c20963b6f978f673b9"
+hash = "8ee6d784be575e3ca6e2700876c897bf55b4a82b8a12575fa9c7572585d458b1"
 
 [[files]]
 file = "configureddefaults/config/visuality/config.toml"

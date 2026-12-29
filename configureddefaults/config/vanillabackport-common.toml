@@ -124,7 +124,7 @@
 	# Range: > 1
 	golem_item_carry_amount = 16
 	#allow Copper Nuggets to be obtainable via crafting
-	has_copper_nuggets = true
+	has_copper_nuggets = false
 	#allow Copper Armor, Weapons and Tools to be obtainable
 	has_copper_toolset = true
 	#allow Weathering Lightning Rods to be obtainable
