@@ -1,7 +1,7 @@
 name = "YUNG's Extras"
 filename = "YungsExtras-1.21.1-NeoForge-5.1.1.jar"
 version = "1.21.1-NeoForge-5.1.1"
-side = "server"
+side = "both"
 config-files = []
 
 [download]

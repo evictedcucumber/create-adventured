@@ -1,7 +1,7 @@
 name = "RightClickHarvest"
 filename = "rightclickharvest-neoforge-4.7.2-1.21.1.jar"
 version = "4.7.2+1.21.1"
-side = "server"
+side = "both"
 config-files = ["config/rightclickharvest.json5"]
 
 [download]

@@ -1,7 +1,7 @@
 name = "Create: Stam1o Tweaks"
 filename = "Stam1oCreateTweaks-1.0.8+1.21.1-Neo.jar"
 version = "1.0.8+1.21.1-neo"
-side = "server"
+side = "both"
 config-files = []
 
 [download]

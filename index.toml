@@ -918,12 +918,12 @@ metafile = true
 
 [[files]]
 file = "mods/ai-improvements.pw.toml"
-hash = "792b3dc7f620513989cba8a3d8ad5752c90ecb8002342c82b20c782cb9e61d00"
+hash = "6de22542fde921c5f4780bcb1b9724969c81b22b36c98d712d7672740592af0b"
 metafile = true
 
 [[files]]
 file = "mods/almanac.pw.toml"
-hash = "53bb8dda9eb3f129fdebf50e9cd63ad622d42415cc32e88884b9ea1b0f076af8"
+hash = "034a6710c3c83dc17b07bce5a6eff8c3b53aede60bba244f331dda1d81236eca"
 metafile = true
 
 [[files]]
@@ -1168,7 +1168,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-stam1o-tweaks.pw.toml"
-hash = "4ce0a79824c679b50dc7b5b50a4f19cdeb0e2f1409689e361fa300e0dc3ff561"
+hash = "1677d4d88c3330a92f7d48fc80a9d09829c39f143314cb955de9ce6fe735a86d"
 metafile = true
 
 [[files]]
@@ -1413,7 +1413,7 @@ metafile = true
 
 [[files]]
 file = "mods/legacyfreecam.pw.toml"
-hash = "760064fb0a02cb011ce568fa143d2db14efcf47bd3515698da6b95eff6161f9e"
+hash = "350e478cbbaa1670ae1b6fb8fed267dd2fec38016e4e9edb273aa0ebc48432c0"
 metafile = true
 
 [[files]]
@@ -1433,7 +1433,7 @@ metafile = true
 
 [[files]]
 file = "mods/lmd.pw.toml"
-hash = "a1ddd2052181aa67d8c40b27481cd7eb068d38538165cb3194b1c4c1299f4903"
+hash = "49b1ef4ecedf203fd5bd5722e07c632853c55d83e1a473076394e7119e3f045f"
 metafile = true
 
 [[files]]
@@ -1488,7 +1488,7 @@ metafile = true
 
 [[files]]
 file = "mods/netherportalfix.pw.toml"
-hash = "18f7cd8c4456d4dc264d7faea253feccccb659d213c41d4436c5db1a4a9115cd"
+hash = "9b123f2d9a7aef03b54374404837e770c06340f5e3ff899f840064da7f2f4f26"
 metafile = true
 
 [[files]]
@@ -1558,7 +1558,7 @@ metafile = true
 
 [[files]]
 file = "mods/rch-supplementaries-compat.pw.toml"
-hash = "0e379ab6cad1f2c1185d3b89f5baa25a084db11688be593cb6006d7d5052daab"
+hash = "a0b7adb704f26ff42515b0800f7bf42b361b5a7e3719a2ea2ab2e26865768724"
 metafile = true
 
 [[files]]
@@ -1603,7 +1603,7 @@ metafile = true
 
 [[files]]
 file = "mods/rightclickharvest.pw.toml"
-hash = "ee2e736d72e3e4856ea8f6cba1b39c971377f9a526eb6f5ad6e19c7e451852c2"
+hash = "8cea646174a037ca17d8f77ba245c963427265ed44c885ba66126d71a3b1ce39"
 metafile = true
 
 [[files]]
@@ -1778,7 +1778,7 @@ metafile = true
 
 [[files]]
 file = "mods/yungs-extras.pw.toml"
-hash = "020dbc90456142a51596bdeb56dd0b05a910ab9491f4484c277caa3319cbd76c"
+hash = "3339389d7438c4f96b07b40d23f76b8ded554a81ec3e3c962499db5032218d0f"
 metafile = true
 
 [[files]]

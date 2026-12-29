@@ -1,7 +1,7 @@
 name = "Let Me Despawn"
 filename = "letmedespawn-neoforge-1.21.1-1.26.11.1.jar"
 version = "1.26.11.1"
-side = "server"
+side = "both"
 config-files = ["config/letmedespawn.json"]
 
 [download]

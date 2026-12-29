@@ -1,7 +1,7 @@
 name = "AI Improvements: Performance Tuning"
 filename = "AI-Improvements-1.21-0.5.3.jar"
 version = "0.5.3"
-side = "server"
+side = "both"
 config-files = ["config/aiimprovements-common.toml"]
 
 [download]

@@ -1,7 +1,7 @@
 name = "RightClickHarvest Supplementaries Compat"
 filename = "rch-supplementaries-compat-neoforge-2.0.0+1.21.jar"
 version = "2.0.0+1.21"
-side = "server"
+side = "both"
 config-files = []
 
 [download]

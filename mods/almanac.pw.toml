@@ -1,7 +1,7 @@
 name = "Almanac"
 filename = "almanac-neoforge-1.21.1-1.26.11.1.jar"
 version = "1.26.11.1"
-side = "server"
+side = "both"
 added-as-dependency = true
 config-files = ["config/almanac-common.toml"]
 
