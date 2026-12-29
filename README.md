@@ -1,17 +1,23 @@
 # Create Adventured
 
-A [Create](https://modrinth.com/project/LNytGWDc) inspired modpack with elements of adventuring.
+A [Create](https://modrinth.com/project/LNytGWDc) inspired modpack with elements of adventuring, for Minecraft 1.21.1 on NeoForge.
+
+- Create with a large set of addons for decor, trains, farming, and kitchens
+- Extra structures, loot, relics, and backpacks for exploring
+- Farmer's Delight, seasons, and handcrafted furniture
+- EMI, Jade, Xaero's maps, and performance mods
 
 ## Playing
 
-Install the pack from [Modrinth](https://modrinth.com/modpack/create-adventured). The Modrinth page description lives in [docs/README-modrinth.md](docs/README-modrinth.md).
+Install the pack from [Modrinth](https://modrinth.com/modpack/create-adventured). For client and server setup, see [docs/README-modrinth.md](docs/README-modrinth.md#setup), which is also the Modrinth page description.
 
+- Key bindings and settings for slower computers: [docs/playing.md](docs/playing.md)
 - Full mod list with versions: [MODS.md](MODS.md)
 - Release history: [CHANGELOG.md](CHANGELOG.md)
 
 ## Building
 
-Building needs the [`evictedcucumber/packwiz`](https://github.com/evictedcucumber/packwiz) fork, which the dev shell provides. The dev shell supports `x86_64-linux` only. Enter the shell (`nix develop` or `direnv allow`), then run `just export` to export the client and server packs. `just --list` shows the other recipes.
+Building needs the [`evictedcucumber/packwiz`](https://github.com/evictedcucumber/packwiz) fork, which the dev shell provides. The dev shell supports `x86_64-linux` only. Enter the shell (`nix develop` or `direnv allow`), then run `just export` to export the client, server, and Bisect Hosting packs. It also rewrites the mod lists and changelogs. `just --list` shows the other recipes.
 
 ## Contributing
 
