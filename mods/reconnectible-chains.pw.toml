@@ -2,7 +2,7 @@ name = "Reconnectible Chains"
 filename = "connectiblechains-3.0.0+1.21.1-neoforge.jar"
 version = "3.0.0+1.21.1-neoforge"
 side = "both"
-config-files = ["config/connectiblechains.json", "config/connectiblechains.toml"]
+config-files = ["config/connectiblechains.json"]
 
 [download]
 url = "https://cdn.modrinth.com/data/5pzBXDS3/versions/KoqllXiZ/connectiblechains-3.0.0%2B1.21.1-neoforge.jar"

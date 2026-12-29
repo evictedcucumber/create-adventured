@@ -105,10 +105,6 @@ file = "configureddefaults/config/connectiblechains.json"
 hash = "f50f145a15545b4d2141f43f16d15579742ab168b08f7fbbf7ac7fd92db76568"
 
 [[files]]
-file = "configureddefaults/config/connectiblechains.toml"
-hash = "ceff5234fb2d7ac7ef0ff569dacfcfa18e4b75ab6be9a0bf532c00fa94551a5e"
-
-[[files]]
 file = "configureddefaults/config/connector.json"
 hash = "67bee06b2b321ed25e0d4e9b5bac7ab76c8ae76442de6caf11f463ce2ae1ac5e"
 
@@ -1099,7 +1095,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-cobblestone-deepslate-generators.pw.toml"
-hash = "65a5ca5ebe57b163deb3e9390a0f7d29d6ccea727dd97985dfa628103ce564c3"
+hash = "04b37cffc31dae82fcf96f15062c8214bb3223c03145f74ca4cff69fdfbdd115"
 metafile = true
 
 [[files]]
@@ -1554,7 +1550,7 @@ metafile = true
 
 [[files]]
 file = "mods/reconnectible-chains.pw.toml"
-hash = "0c7e67ec825406aea270c6a4991e3e0587490ebfcedaf4221813eda460c3aa14"
+hash = "d3428124ea1e1b8ea425652357c63380fa32c2d1b30f3faa0ccdc87e84f5a734"
 metafile = true
 
 [[files]]
