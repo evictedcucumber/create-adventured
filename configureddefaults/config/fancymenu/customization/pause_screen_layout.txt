@@ -1184,10 +1184,10 @@ vanilla_button {
   auto_sizing_base_gui_width = 0
   auto_sizing_base_gui_height = 0
   sticky_anchor = false
-  anchor_point = vanilla
-  x = 484
-  y = 209
-  width = 98
+  anchor_point = mid-centered
+  x = -102
+  y = 15
+  width = 204
   height = 20
   stay_on_screen = true
   element_loading_requirement_container_identifier = 52bca8cd-05c0-444d-a2eb-2c83a6c041c7-1770838077269
@@ -1229,7 +1229,7 @@ vanilla_button {
   nine_slice_slider_handle_border_x = 5
   nine_slice_slider_handle_border_y = 5
   automated_button_clicks = 0
-  is_hidden = true
+  is_hidden = false
 }
 
 vanilla_button {

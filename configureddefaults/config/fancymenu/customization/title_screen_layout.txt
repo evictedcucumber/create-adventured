@@ -356,10 +356,10 @@ element {
   auto_sizing_base_gui_height = 540
   sticky_anchor = false
   anchor_point = top-centered
-  x = -258
-  y = 25
-  width = 518
-  height = 108
+  x = -132
+  y = 12
+  width = 264
+  height = 55
   stay_on_screen = true
   element_loading_requirement_container_identifier = c98a4e69-7449-44b5-8a67-91a48ccf7b7b-1770837829452
   [loading_requirement_container_meta:c98a4e69-7449-44b5-8a67-91a48ccf7b7b-1770837829452] = [groups:][instances:]

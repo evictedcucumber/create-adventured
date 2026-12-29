@@ -341,10 +341,6 @@ file = "configureddefaults/config/fancymenu/assets/custom_minecraft_title.png"
 hash = "a4fc73fcafa467afcd220f2dd93ed8bb8589b23174ef41ff342b3e9751843030"
 
 [[files]]
-file = "configureddefaults/config/fancymenu/custom_gui_screens.txt"
-hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
-
-[[files]]
 file = "configureddefaults/config/fancymenu/customizablemenus.txt"
 hash = "bb23da946059332f51f4b2014071fb2a8dcad6dd41270c622b6c372d3087930e"
 
@@ -370,7 +366,7 @@ hash = "38bb98080c3930a431ada84d6c77fce2da096c2315f3708830f68ef6984fda95"
 
 [[files]]
 file = "configureddefaults/config/fancymenu/customization/pause_screen_layout.txt"
-hash = "be2ce1a8fc73e2356bba7565ee69632218a848f48a6f19e444c33faed930d2cb"
+hash = "5cb65b40736a2f9d04d278958d96c5e3c47aa84898e5fa197b540be35f6f7dd5"
 
 [[files]]
 file = "configureddefaults/config/fancymenu/customization/smoker_screen_layout.txt"
@@ -378,15 +374,11 @@ hash = "fca6cda54bc34fb9aca0dfe2f62352bcd02e6123b4681a433edbd08cb77261e0"
 
 [[files]]
 file = "configureddefaults/config/fancymenu/customization/title_screen_layout.txt"
-hash = "2b457ffa91487e9ced0c19000285d511567c575237fdb130e73e64ad98007b47"
+hash = "d415655ef4d48abb5fce4b05b8e76e3c5206d05a4cf83a53696aab23e1e7225c"
 
 [[files]]
 file = "configureddefaults/config/fancymenu/options.txt"
 hash = "8f710cf2524bb451c5d94c02fc54ffd63cac8457ebf1d67cda26490681f2ae5f"
-
-[[files]]
-file = "configureddefaults/config/fancymenu/ui_themes/dark.json"
-hash = "01e2a3b5d250c0259a7f97f0d353785bfeab6d7ee2e147c16bb910f1d23e9498"
 
 [[files]]
 file = "configureddefaults/config/farmersdelight-client.toml"
