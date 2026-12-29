@@ -129,7 +129,7 @@
 	#Following pets teleport with you instantly when you teleport
 	pets_follow_teleports = true
 
-[torch]
+[misc.torch]
 	#Allows torches to set entities on fire
 	torch_fire = false
 	#Allows torches to set entities on fire when held in offhand given you are attacking with a sword

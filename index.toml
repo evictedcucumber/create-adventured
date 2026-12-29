@@ -10,7 +10,7 @@ hash = "6d46bdc090d4bb9bdfb660be4ca94075dc08e09d5fed84108eba92a422a23c49"
 
 [[files]]
 file = "configureddefaults/config/DistantHorizons.toml"
-hash = "9b79fb1ecf2ca8241785b88e1f018518c418c488b50be09928c1d80d75de3a37"
+hash = "a05ef75887abfb0dea8b881543b2bbe9c3c2ae24da0a4a6f9e450e424f54fdd5"
 
 [[files]]
 file = "configureddefaults/config/MouseTweaks.cfg"
@@ -54,7 +54,7 @@ hash = "b149cf9d812fbd073a750e72cb7d2310a564cee98b0adbaaab12ff221a2b1bdd"
 
 [[files]]
 file = "configureddefaults/config/amendments-common.toml"
-hash = "1cf4a3c3eff42e546c4006dfaa98e8dfc2aa963f7a0cce8f7600f7b95c690b76"
+hash = "cd23c3c0b4847e7a60a977cd5ab1dcfb6e08bfc8472b1452d3d0deff85c3cbc9"
 
 [[files]]
 file = "configureddefaults/config/appleskin-client.toml"
