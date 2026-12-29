@@ -1,8 +1,8 @@
 version:3955
 ao:true
-biomeBlendRadius:7
+biomeBlendRadius:2
 enableVsync:false
-entityDistanceScaling:5.0
+entityDistanceScaling:1.0
 entityShadows:true
 forceUnicodeFont:false
 japaneseGlyphVariants:false
@@ -15,15 +15,15 @@ prioritizeChunkUpdates:0
 fullscreen:false
 gamma:0.5
 graphicsMode:1
-guiScale:2
-maxFps:260
+guiScale:0
+maxFps:120
 mipmapLevels:4
 narrator:0
 particles:0
 reducedDebugInfo:false
 renderClouds:"false"
 renderDistance:8
-simulationDistance:12
+simulationDistance:8
 screenEffectScale:1.0
 soundDevice:""
 autoJump:false
@@ -48,7 +48,7 @@ mouseSensitivity:0.5
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:["vanilla","mod_resources","fabric","moonlight:merged_pack","file/Icons v.1.14.zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/MandalasGUI_AddOn+DarkModded_V5.0.zip","file/§6Immersive§8_§6Interfaces§8.zip","file/§6Immersive_Interfaces_Modded.zip","supplementaries:darker_ropes","file/Blockier Goat Horn v1.2.zip","file/Fancy Crops v1.3.zip","file/Fine Armoury v1.8.zip","file/Fluffy Carpets v1.1.zip","railways:green_signals","continuity:default","continuity:glass_pane_culling_fix","vanillabackport:freshly_animated","file/FreshAnimations_v1.11.2_1.20+.zip","file/FA+All_Extensions-v1.10.1.zip","file/FA+Player-v1.1.zip","vanillabackport:backported_ost"]
+resourcePacks:["vanilla","mod_resources","fabric","moonlight:merged_pack","file/Icons v.1.14.zip","file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/MandalasGUI_AddOn+DarkModded_V5.0.zip","file/§6Immersive§8_§6Interfaces§8.zip","file/§6Immersive_Interfaces_Modded.zip","supplementaries:darker_ropes","file/Blockier Goat Horn v1.2.zip","file/Fancy Crops v1.3.zip","file/Fine Armoury v1.8.zip","file/Fluffy Carpets v1.1.zip","railways:green_signals","continuity:default","continuity:glass_pane_culling_fix","vanillabackport:freshly_animated","file/FreshAnimations_v1.11.3_1.20+.zip","file/FA+All_Extensions-v1.10.3.zip","file/FA+Player-v1.1.zip","vanillabackport:backported_ost"]
 incompatibleResourcePacks:["file/MandalasGUI+Dakmode_1.21.6_v2.1.zip","file/MandalasGUI_AddOn+DarkModded_V5.0.zip","railways:green_signals"]
 lastServer:
 lang:en_us
@@ -103,10 +103,10 @@ key_key.playerlist:key.keyboard.tab
 key_key.pickItem:key.mouse.middle
 key_key.command:key.keyboard.slash
 key_key.socialInteractions:key.keyboard.p
-key_key.screenshot:key.keyboard.unknown
+key_key.screenshot:key.keyboard.f2
 key_key.togglePerspective:key.keyboard.f5
 key_key.smoothCamera:key.keyboard.unknown
-key_key.fullscreen:key.keyboard.unknown
+key_key.fullscreen:key.keyboard.f11
 key_key.spectatorOutlines:key.keyboard.unknown
 key_key.swapOffhand:key.keyboard.f
 key_key.saveToolbarActivator:key.keyboard.unknown

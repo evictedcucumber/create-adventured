@@ -638,7 +638,7 @@ hash = "45162f45aa2db525a0edc483959f35b6d958ba2e54066a4f87e7f3c3f0f99166"
 
 [[files]]
 file = "configureddefaults/config/sodium-extra-options.json"
-hash = "057e88b4e464e8c8a699a4ee0cc79569197b900202098b7c55364616f9d36c8e"
+hash = "90328e89f50448ae50ea54a98813e0f1c76d897374f63a61615290d0203d4dd1"
 
 [[files]]
 file = "configureddefaults/config/sodium-extra.properties"
@@ -878,7 +878,7 @@ hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
 
 [[files]]
 file = "configureddefaults/options.txt"
-hash = "d1b47660897d3ff8ce765234bb06c252e253de42891a33eee4071e477206a343"
+hash = "8afd539dc632d6cdd8026ed0c80cbdcccd293ca2b41ec7218d266a77f8003c22"
 
 [[files]]
 file = "mods/3dskinlayers.pw.toml"
