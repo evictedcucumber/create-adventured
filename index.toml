@@ -130,7 +130,7 @@ hash = "3a2e328d298b0ef379673beffa566eda2d92b4f1d0e00425573b59f0ea66e646"
 
 [[files]]
 file = "configureddefaults/config/corpse-server.toml"
-hash = "5b65d1f1b9bb18380dab9b94e90be7436c61afba6b3b70ac7aa86466d535bca8"
+hash = "8403d8f1739b3285ec5bb435246a06595be02ab966c2bd9a8e366d429f331740"
 
 [[files]]
 file = "configureddefaults/config/corpsecurioscompat-common.toml"
@@ -146,7 +146,7 @@ hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
 
 [[files]]
 file = "configureddefaults/config/create-server.toml"
-hash = "9601686cbeee2193c34c763ac400afd7d17210e8c545bb64c5b30c506ccc1628"
+hash = "e095e7b969823675bc3d409a01336c82bb0b39f0c277f8805ba18720c6853df0"
 
 [[files]]
 file = "configureddefaults/config/create_central_kitchen-client.toml"

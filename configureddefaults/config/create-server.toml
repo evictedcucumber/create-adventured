@@ -458,13 +458,13 @@
 	#The amount of Schematics a player can upload until previous ones are overwritten.
 	# Default: 10
 	# Range: > 1
-	maxSchematics = 128
+	maxSchematics = 10
 	#.
 	#[in KiloBytes]
 	#The maximum allowed file size of uploaded Schematics.
 	# Default: 256
 	# Range: > 16
-	maxTotalSchematicSize = 512
+	maxTotalSchematicSize = 256
 	#.
 	#[in Bytes]
 	#The maximum packet size uploaded Schematics are split into.
