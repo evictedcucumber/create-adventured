@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # Starts the server, installing NeoForge on the first run.
+# Usage: start.sh [server arguments], such as --port 25570
 # Needs Java 21+, curl or wget, and sha256sum or shasum.
 
 set -euo pipefail
@@ -43,6 +44,8 @@ NEOFORGE_INSTALLER_SHA256="6e9da1f350ab34b303ebdec2d446389bd176632d84b61f7ba52eb
 NEOFORGE_INSTALLER="neoforge-${NEOFORGE_VERSION}-installer.jar"
 NEOFORGE_URL="https://maven.neoforged.net/releases/net/neoforged/neoforge/${NEOFORGE_VERSION}/${NEOFORGE_INSTALLER}"
 NEOFORGE_ARGS="libraries/net/neoforged/neoforge/${NEOFORGE_VERSION}/unix_args.txt"
+# The installer writes unix_args.txt early, so only this file proves it finished.
+NEOFORGE_INSTALLED="${NEOFORGE_ARGS%/*}/.installed"
 
 sha256_of() {
     if command -v sha256sum > /dev/null 2>&1; then
@@ -60,7 +63,7 @@ download_installer() {
     trap 'rm -f -- "${tmp:-}"' EXIT
     if command -v curl > /dev/null 2>&1; then
         msg_info "curl: Downloading neoforge installer."
-        curl -fsSL --retry 3 --connect-timeout 15 -o "$tmp" "${NEOFORGE_URL}" ||
+        curl -fsSL --retry 3 --connect-timeout 15 --speed-limit 1 --speed-time 30 -o "$tmp" "${NEOFORGE_URL}" ||
             { msg_error "curl: Failed to download neoforge installer"; exit 1; }
     elif command -v wget > /dev/null 2>&1; then
         msg_info "wget: Downloading neoforge installer."
@@ -73,7 +76,7 @@ download_installer() {
     mv -- "$tmp" "${NEOFORGE_INSTALLER}"
 }
 
-if [[ ! -f "${NEOFORGE_ARGS}" ]]; then
+if [[ ! -f "${NEOFORGE_INSTALLED}" ]]; then
     if [[ ! -f "${NEOFORGE_INSTALLER}" ]]; then
         msg_info "Missing neoforge installer, downloading..."
         download_installer
@@ -94,6 +97,7 @@ if [[ ! -f "${NEOFORGE_ARGS}" ]]; then
     fi
 
     rm -f -- run.sh run.bat
+    touch -- "${NEOFORGE_INSTALLED}"
 fi
 
 if ! grep -qiE '^eula=true[[:space:]]*$' eula.txt 2> /dev/null; then
@@ -102,4 +106,4 @@ if ! grep -qiE '^eula=true[[:space:]]*$' eula.txt 2> /dev/null; then
     exit 1
 fi
 
-exec java "@user_jvm_args.txt" "@${NEOFORGE_ARGS}" nogui
+exec java "@user_jvm_args.txt" "@${NEOFORGE_ARGS}" nogui "$@"

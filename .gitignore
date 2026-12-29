@@ -3,6 +3,11 @@
 .direnv
 .claude
 *.bak
-serverconfig/eula.txt
-serverconfig/installer.log
-serverconfig/neoforge-*-installer.jar
+# Everything a server writes when start.sh or start.ps1 runs here
+serverconfig/*
+!serverconfig/CHANGELOG.md
+!serverconfig/MODS.md
+!serverconfig/server.properties
+!serverconfig/start.sh
+!serverconfig/start.ps1
+!serverconfig/user_jvm_args.txt
